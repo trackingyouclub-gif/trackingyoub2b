@@ -5,6 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TrackingYou Empresas — Sistema de Rastreamento e Gestão para Frotas e Ativos</title>
 <meta name="description" content="Plataforma de rastreamento white label para setor público, empresas e frotas. Rastreador veicular 4G e tags sem chip, unificados em um único sistema de gestão.">
+<link rel="canonical" href="https://www.trackingyou.com.br/">
+<meta name="theme-color" content="#0f6b5c">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="TrackingYou Empresas">
+<meta property="og:url" content="https://www.trackingyou.com.br/">
+<meta property="og:title" content="TrackingYou Empresas — Rastreamento e gestão para frotas e ativos">
+<meta property="og:description" content="Rastreador veicular 4G homologado Anatel e tags sem chip, unificados em uma plataforma white label. Agende uma reunião comercial.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f6b5c'/%3E%3Cpath d='M16 7a6.5 6.5 0 0 0-6.5 6.5C9.5 18.4 16 25 16 25s6.5-6.6 6.5-11.5A6.5 6.5 0 0 0 16 7z' fill='%23f6f4ef'/%3E%3Ccircle cx='16' cy='13.5' r='2.4' fill='%230f6b5c'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"TrackingYou","legalName":"MF Rastreadores e Soluções Tecnológicas LTDA","taxID":"64.890.295/0001-00","url":"https://www.trackingyou.com.br/","address":{"@type":"PostalAddress","streetAddress":"R. Caldas Novas, 50, Cond. B Trade — Bethaville I","addressLocality":"Barueri","addressRegion":"SP","addressCountry":"BR"},"contactPoint":{"@type":"ContactPoint","telephone":"+55-11-97583-7457","contactType":"sales","areaServed":"BR","availableLanguage":"Portuguese"}}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -187,6 +200,45 @@
   .footer-links { display:flex; gap:1.6rem; font-size:0.85rem; color:var(--muted); list-style:none; }
 
   ::selection { background:var(--teal-glow); }
+
+  /* NAV extra */
+  .nav-right { display:flex; align-items:center; gap:1.2rem; }
+  .logo { white-space:nowrap; }
+  .nav-links { gap:1.4rem; margin:0 1.5rem; }
+  .nav-links a { text-decoration:none; white-space:nowrap; }
+  @media (max-width:1180px){ .nav-links{ display:none; } }
+  .nav-login { font-size:0.86rem; font-weight:600; color:var(--teal); text-decoration:none; white-space:nowrap; }
+  .nav-login:hover { color:var(--teal-bright); }
+  @media (max-width:560px){ .nav-login{ display:none; } }
+
+  /* FUNCIONALIDADES */
+  .feat-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1.25rem; margin-top:3rem; }
+  @media (max-width:980px){ .feat-grid{ grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:560px){ .feat-grid{ grid-template-columns:1fr; } }
+  .feat-card { background:var(--card); border:1px solid var(--border); border-radius:var(--radius-lg); padding:1.6rem 1.4rem; }
+  .feat-card .fi { width:42px; height:42px; border-radius:10px; background:var(--teal-glow); border:1px solid var(--teal-border); display:flex; align-items:center; justify-content:center; margin-bottom:1rem; color:var(--teal); }
+  .feat-card h3 { font-family:'Source Serif 4',serif; font-size:1.02rem; font-weight:700; margin-bottom:0.45rem; }
+  .feat-card p { font-size:0.85rem; color:var(--muted); line-height:1.6; }
+  .feat-stat { display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; margin-top:2rem; background:var(--card); border:1px solid var(--border); border-radius:var(--radius-lg); padding:1.6rem 2rem; }
+  .feat-stat .num { font-family:'Source Serif 4',serif; font-size:2.6rem; font-weight:700; color:var(--teal); line-height:1; }
+  .feat-stat .txt { flex:1; min-width:240px; font-size:0.92rem; color:var(--muted); line-height:1.6; }
+  .feat-stat .txt b { color:var(--text); }
+
+  /* FAQ */
+  .faq-list { margin-top:2.5rem; max-width:860px; display:flex; flex-direction:column; gap:0.8rem; }
+  .faq-list details { background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:1.1rem 1.4rem; }
+  .faq-list details[open] { border-color:var(--teal-border); }
+  .faq-list summary { cursor:pointer; font-weight:600; font-size:0.98rem; list-style:none; display:flex; justify-content:space-between; gap:1rem; }
+  .faq-list summary::-webkit-details-marker { display:none; }
+  .faq-list summary::after { content:'+'; color:var(--teal); font-weight:700; font-size:1.2rem; line-height:1; }
+  .faq-list details[open] summary::after { content:'−'; }
+  .faq-list details p { margin-top:0.8rem; font-size:0.9rem; color:var(--muted); line-height:1.7; }
+
+  /* WHATSAPP FLUTUANTE */
+  .wa-float { position:fixed; right:22px; bottom:22px; z-index:60; width:58px; height:58px; border-radius:50%; background:#25d366; display:flex; align-items:center; justify-content:center; box-shadow:0 6px 20px rgba(0,0,0,0.18); transition:transform .2s; }
+  .wa-float:hover { transform:scale(1.06); }
+  .footer-contact { font-size:0.85rem; margin-top:10px; display:flex; gap:1.2rem; flex-wrap:wrap; }
+  .footer-contact a { color:var(--teal); font-weight:600; text-decoration:none; }
 </style>
 </head>
 <body>
@@ -197,12 +249,15 @@
       <div class="logo">Tracking<span>You</span><span class="logo-tag">Empresas</span></div>
       <ul class="nav-links">
         <li><a href="#tecnologias">Tecnologias</a></li>
-        <li><a href="#setores">Setores</a></li>
         <li><a href="#plataforma">Plataforma</a></li>
-        <li><a href="#seguranca">Segurança</a></li>
+        <li><a href="#funcionalidades">Funcionalidades</a></li>
         <li><a href="#processo">Como funciona</a></li>
+        <li><a href="#duvidas">Dúvidas</a></li>
       </ul>
-      <a href="#contato" class="nav-cta">Agendar reunião</a>
+      <div class="nav-right">
+        <a href="https://app.tracking-you.com" class="nav-login" target="_blank" rel="noopener">Acessar plataforma</a>
+        <a href="#contato" class="nav-cta">Agendar reunião</a>
+      </div>
     </nav>
   </div>
 </header>
@@ -405,6 +460,29 @@
   </div>
 </section>
 
+<section id="funcionalidades">
+  <div class="container">
+    <div class="section-eyebrow">Funcionalidades</div>
+    <h2 class="section-title">Tudo o que sua equipe controla em um só painel.</h2>
+    <p class="section-sub">Recursos disponíveis na web e no aplicativo para iOS e Android, com o mesmo controle de permissões.</p>
+    <div class="feat-grid">
+      <div class="feat-card"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div><h3>Localização em tempo real</h3><p>Todos os veículos no mapa, com posição, velocidade e status, pelo computador ou pelo app.</p></div>
+      <div class="feat-card"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>Bloqueio remoto</h3><p>Bloqueie e desbloqueie o veículo à distância, direto da plataforma ou do celular.</p></div>
+      <div class="feat-card"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 21h20L12 3z"/><path d="M12 10v5M12 18h.01"/></svg></div><h3>Alertas antifurto</h3><p>Aviso de veículo em movimento, bateria do rastreador violada e detecção de jammer.</p></div>
+      <div class="feat-card"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7l5-3 6 3 5-3v13l-5 3-6-3-5 3V7z"/><path d="M9 4v13M15 7v13"/></svg></div><h3>Cercas virtuais</h3><p>Áreas no mapa com alerta de entrada e saída e limite de velocidade por região.</p></div>
+      <div class="feat-card"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Mais de 80 relatórios</h3><p>Trajetos, paradas, velocidade, quilometragem, ignição e tempo de direção, com envio agendado.</p></div>
+      <div class="feat-card"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg></div><h3>Motoristas</h3><p>Cadastro de condutores e relatórios de condução por motorista.</p></div>
+      <div class="feat-card"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div><h3>Despesas da frota</h3><p>Controle de gastos por veículo: combustível, manutenção e outros custos.</p></div>
+      <div class="feat-card"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></div><h3>Entregas e coletas</h3><p>Tarefas com status atualizado automaticamente pela posição do veículo.</p></div>
+    </div>
+    <div class="feat-stat">
+      <div class="num">PDF</div>
+      <div class="txt"><b>Apresentação completa da TrackingYou.</b> Baixe e compartilhe com sua equipe ou com quem decide a contratação.</div>
+      <a href="trackingyou-apresentacao.pdf" class="btn-ghost" download>Baixar apresentação ↓</a>
+    </div>
+  </div>
+</section>
+
 <section id="seguranca" class="tech-alt">
   <div class="container">
     <div class="section-eyebrow">Conformidade e segurança</div>
@@ -427,7 +505,7 @@
   <div class="container">
     <div class="section-eyebrow">Como funciona a contratação</div>
     <h2 class="section-title">Cada operação tem um porte diferente. A proposta também.</h2>
-    <p class="section-sub">Não trabalhamos com preço fechado de prateleira — o volume de equipamentos, a estrutura da sua operação e o modelo de contrato (aquisição, mensalidade, comodato) definem a proposta.</p>
+    <p class="section-sub">Não trabalhamos com preço fechado de prateleira — o volume de equipamentos, a estrutura da sua operação e as condições de contrato definem a proposta: aquisição dos equipamentos e mensalidade da plataforma, com valores por volume.</p>
     <div class="process-steps">
       <div class="process-step">
         <h4>Contato inicial</h4>
@@ -445,6 +523,21 @@
         <h4>Implantação</h4>
         <p>Equipamentos entregues, plataforma configurada e equipe treinada para operar.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="duvidas" class="tech-alt">
+  <div class="container">
+    <div class="section-eyebrow">Dúvidas frequentes</div>
+    <h2 class="section-title">Perguntas que recebemos antes da reunião.</h2>
+    <div class="faq-list">
+      <details><summary>O equipamento é comprado ou alugado?</summary><p>Os rastreadores são adquiridos pela sua empresa ou instituição. A plataforma, o chip M2M e o suporte são cobrados em mensalidade por veículo, com valores menores conforme o volume.</p></details>
+      <details><summary>O chip de dados está incluso?</summary><p>Sim. O TrackingYou PRO usa chip M2M já incluso na mensalidade — sem conta de celular à parte.</p></details>
+      <details><summary>Como é feita a instalação?</summary><p>O TrackingYou PRO é instalado no veículo por técnico habilitado; orientamos sua equipe ou indicamos parceiros. A TAG+YOU não precisa de instalação.</p></details>
+      <details><summary>O que acontece em caso de roubo ou furto?</summary><p>A plataforma avisa sobre movimento fora de hora, violação de bateria e uso de jammer, e permite bloquear o veículo remotamente. Para operações críticas, recomendamos combinar o PRO com a TAG+YOU.</p></details>
+      <details><summary>Dá para acompanhar pelo celular?</summary><p>Sim. Há aplicativo para iOS e Android, com as mesmas permissões da versão web e sem custo adicional por usuário.</p></details>
+      <details><summary>Vocês atendem fora de São Paulo?</summary><p>Sim. Atendemos setor público, frotas, logística e segurança patrimonial em todo o Brasil.</p></details>
     </div>
   </div>
 </section>
@@ -542,15 +635,25 @@
           MF Rastreadores e Soluções Tecnológicas LTDA · CNPJ 64.890.295/0001-00<br>
           R. Caldas Novas, 50, Cond. B Trade — Bethaville I, Barueri – SP
         </div>
+        <div class="footer-contact">
+          <a href="https://wa.me/5511975837457" target="_blank" rel="noopener">WhatsApp comercial: (11) 97583-7457</a>
+          <a href="https://app.tracking-you.com" target="_blank" rel="noopener">Acessar plataforma</a>
+        </div>
       </div>
       <ul class="footer-links">
         <li><a href="#tecnologias">Tecnologias</a></li>
         <li><a href="#plataforma">Plataforma</a></li>
+        <li><a href="#funcionalidades">Funcionalidades</a></li>
+        <li><a href="#duvidas">Dúvidas</a></li>
         <li><a href="#contato">Contato</a></li>
       </ul>
     </div>
   </div>
 </footer>
+
+<a class="wa-float" href="https://wa.me/5511975837457?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20falar%20com%20o%20time%20comercial%20da%20TrackingYou." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm0-21.6A11.8 11.8 0 0 0 1.9 17.9L.2 24l6.3-1.6A11.8 11.8 0 1 0 12 .2z"/></svg>
+</a>
 
 </body>
 </html>
