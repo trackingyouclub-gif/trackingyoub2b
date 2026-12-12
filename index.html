@@ -1,678 +1,683 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TrackingYou Empresas — Sistema de Rastreamento e Gestão para Frotas e Ativos</title>
-<meta name="description" content="Plataforma de rastreamento white label para setor público, empresas e frotas. Rastreador veicular 4G e tags sem chip, unificados em um único sistema de gestão.">
-<link rel="canonical" href="https://www.trackingyou.com.br/">
-<meta name="theme-color" content="#0f6b5c">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="pt_BR">
-<meta property="og:site_name" content="TrackingYou Empresas">
-<meta property="og:url" content="https://www.trackingyou.com.br/">
-<meta property="og:title" content="TrackingYou Empresas — Rastreamento e gestão para frotas e ativos">
-<meta property="og:description" content="Rastreador veicular 4G homologado Anatel e tags sem chip, unificados em uma plataforma white label. Agende uma reunião comercial.">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f6b5c'/%3E%3Cpath d='M16 7a6.5 6.5 0 0 0-6.5 6.5C9.5 18.4 16 25 16 25s6.5-6.6 6.5-11.5A6.5 6.5 0 0 0 16 7z' fill='%23f6f4ef'/%3E%3Ccircle cx='16' cy='13.5' r='2.4' fill='%230f6b5c'/%3E%3C/svg%3E">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrackingYou — Rastreamento e bloqueio para veículos e frotas</title>
+<meta name="description" content="Plataforma própria de rastreamento e bloqueio remoto de veículos, com app para iOS e Android. Atendimento para veículo individual, frotas e empresas em todo o Brasil.">
+<meta name="theme-color" content="#222222">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23222'/%3E%3Cpath d='M16 7a6.5 6.5 0 0 0-6.5 6.5C9.5 18.4 16 25 16 25s6.5-6.6 6.5-11.5A6.5 6.5 0 0 0 16 7z' fill='%232FAF62'/%3E%3Ccircle cx='16' cy='13.5' r='2.4' fill='%23222'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"TrackingYou","legalName":"MF Rastreadores e Soluções Tecnológicas LTDA","taxID":"64.890.295/0001-00","url":"https://www.trackingyou.com.br/","address":{"@type":"PostalAddress","streetAddress":"R. Caldas Novas, 50, Cond. B Trade — Bethaville I","addressLocality":"Barueri","addressRegion":"SP","addressCountry":"BR"},"contactPoint":{"@type":"ContactPoint","telephone":"+55-11-97583-7457","contactType":"sales","areaServed":"BR","availableLanguage":"Portuguese"}}
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --bg: #f6f4ef;
-    --bg2: #edeae1;
-    --card: #ffffff;
-    --card2: #f9f7f2;
-    --teal: #0f6b5c;
-    --teal-bright: #12836f;
-    --teal-glow: rgba(15,107,92,0.10);
-    --teal-border: rgba(15,107,92,0.28);
-    --gold: #a97c1f;
-    --gold-glow: rgba(169,124,31,0.12);
-    --text: #1c2430;
-    --muted: #6b6f66;
-    --border: rgba(28,36,32,0.10);
-    --success: #4a7c4e;
-    --success-glow: rgba(74,124,78,0.12);
-    --amber: #a97c1f;
-    --radius: 10px;
-    --radius-lg: 16px;
-  }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  html { scroll-behavior: smooth; }
-  body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--text); line-height:1.6; overflow-x:hidden; }
-  .display { font-family:'Source Serif 4',serif; letter-spacing:-0.01em; }
-  .container { max-width:1180px; margin:0 auto; padding:0 2rem; }
-  a { color:inherit; }
-  img { max-width:100%; display:block; }
+:root{--g:#2FAF62;--g2:#2A9B57;--teal:#0f6b5c;--d0:#1a1a1a;--d1:#222;--d2:#333;--d3:#444;--l:#ddd;--mut:#a9a9a9;--r:12px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:'Open Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;background:var(--d1);color:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img,svg{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--g);color:#fff;padding:12px 22px;border-radius:8px;font-weight:700;font-size:15px;border:2px solid var(--g);cursor:pointer;font-family:inherit;transition:.15s}
+.btn:hover{background:var(--g2);border-color:var(--g2)}
+.btn.o{background:transparent;color:var(--g)}.btn.o:hover{background:rgba(47,175,98,.12)}
+.btn.w{background:#fff;color:#1a1a1a;border-color:#fff}.btn.ow{background:transparent;color:#fff;border-color:#fff}
+.btn.sm{padding:9px 16px;font-size:14px}
+.eyebrow{color:var(--g);font-weight:700;font-size:12.5px;letter-spacing:1.4px;text-transform:uppercase;margin-bottom:8px}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.15;margin-bottom:12px}
+.sub{color:var(--mut);max-width:680px;margin-bottom:34px;font-size:16.5px}
+section{padding:72px 0}.alt{background:var(--d2)}
 
-  /* NAV */
-  header { position:sticky; top:0; z-index:50; background:rgba(246,244,239,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--border); }
-  nav { display:flex; align-items:center; justify-content:space-between; padding:1.1rem 0; }
-  .logo { font-size:1.25rem; font-weight:700; }
-  .logo span { color:var(--teal-bright); }
-  .logo-tag { display:inline-block; margin-left:10px; font-family:'Inter',sans-serif; font-size:0.65rem; font-weight:700; letter-spacing:0.08em; color:var(--teal-bright); background:var(--teal-glow); border:1px solid var(--teal-border); padding:3px 9px; border-radius:100px; vertical-align:2px; text-transform:uppercase; }
-  .nav-links { display:flex; gap:2rem; list-style:none; font-size:0.9rem; color:var(--muted); }
-  .nav-links a:hover { color:var(--text); }
-  .nav-cta { background:var(--teal); color:#fff; padding:10px 22px; border-radius:8px; text-decoration:none; font-size:0.86rem; font-weight:600; transition:background .2s; white-space:nowrap; }
-  .nav-cta:hover { background:var(--teal-bright); }
-  .nav-mobile-links { display:none; }
-  @media (max-width:860px){ .nav-links{ display:none; } }
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(26,26,26,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--d3)}
+.nav{display:flex;align-items:center;gap:22px;height:68px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:21px;margin-right:auto}.logo b{color:var(--g)}
+.logo svg{width:28px;height:28px}
+.nav nav{display:flex;gap:22px;font-size:14.5px;color:var(--l)}.nav nav a:hover{color:var(--g)}
+.nav .acts{display:flex;gap:10px}
+.burger{display:none;background:none;border:1px solid var(--d3);color:#fff;border-radius:8px;width:42px;height:42px;font-size:20px;cursor:pointer}
 
-  section { padding:6rem 0; }
-  .section-eyebrow { color:var(--teal-bright); font-size:0.76rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:0.9rem; }
-  .section-title { font-size:clamp(1.8rem,3.4vw,2.5rem); font-weight:700; line-height:1.2; margin-bottom:1rem; }
-  .section-sub { color:var(--muted); font-size:1.05rem; max-width:620px; line-height:1.7; }
+/* hero */
+.hero{position:relative;padding:64px 0 72px;overflow:hidden;background:radial-gradient(circle at 82% 38%,#0f5a49 0,#222 60%)}
+.hero .bgph{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.16;mix-blend-mode:luminosity}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.02fr 1fr;gap:36px;align-items:center}
+h1{font-size:clamp(34px,4.6vw,52px);line-height:1.08;margin-bottom:18px;letter-spacing:-.5px}h1 span{color:var(--g)}
+.hero p.lead{color:var(--l);font-size:18px;max-width:520px;margin-bottom:26px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chips span{background:rgba(47,175,98,.14);border:1px solid rgba(47,175,98,.6);color:#8fe0ae;border-radius:30px;padding:6px 14px;font-size:13px;font-weight:600}
+.hv{position:relative;aspect-ratio:1.16/1}
+.hv .lap{position:absolute;left:0;top:6%;width:84%}
+.hv .ph{position:absolute;right:0;top:0;width:30%;filter:drop-shadow(0 18px 28px rgba(0,0,0,.55))}
+.hv .dv{position:absolute;left:28%;bottom:0;width:34%;filter:drop-shadow(0 14px 20px rgba(0,0,0,.6));transform:rotate(-5deg)}
+.hv .lap{filter:drop-shadow(0 20px 34px rgba(0,0,0,.5))}
 
-  /* HERO */
-  .hero { padding:5.5rem 0 4rem; position:relative; overflow:hidden; }
-  .hero::before { content:''; position:absolute; top:-200px; right:-200px; width:600px; height:600px; background:radial-gradient(circle, var(--teal-glow), transparent 70%); pointer-events:none; }
-  .hero-grid { display:block; position:relative; margin:0 auto; }
-  .badge { display:inline-flex; align-items:center; gap:8px; background:var(--teal-glow); border:1px solid var(--teal-border); color:var(--teal-bright); padding:7px 16px; border-radius:100px; font-size:0.78rem; font-weight:600; letter-spacing:0.04em; margin-bottom:1.6rem; }
-  .hero h1 { font-size:clamp(2.3rem,4.6vw,3.4rem); font-weight:700; line-height:1.12; letter-spacing:-0.02em; margin-bottom:1.4rem; }
-  .hero h1 em { font-style:normal; color:var(--teal-bright); }
-  .hero p.sub { font-size:1.08rem; color:var(--muted); max-width:540px; margin-bottom:2.2rem; line-height:1.75; }
-  .hero-ctas { display:flex; gap:1rem; flex-wrap:wrap; margin-bottom:2.6rem; }
-  .btn-primary { background:var(--teal); color:#fff; padding:14px 28px; border-radius:var(--radius); font-size:0.96rem; font-weight:700; text-decoration:none; transition:all .2s; border:none; cursor:pointer; display:inline-flex; align-items:center; gap:8px; }
-  .btn-primary:hover { background:var(--teal-bright); transform:translateY(-1px); }
-  .btn-ghost { background:transparent; color:var(--text); padding:14px 28px; border-radius:var(--radius); font-size:0.96rem; font-weight:600; text-decoration:none; border:1px solid var(--border); transition:all .2s; }
-  .btn-ghost:hover { border-color:var(--teal-border); color:var(--teal-bright); }
-  .hero-trust { display:flex; gap:1.8rem; flex-wrap:wrap; font-size:0.82rem; color:var(--muted); }
-  .hero-trust span { display:flex; align-items:center; gap:7px; }
+/* trust */
+.trust{background:var(--d0);padding:26px 0;border-block:1px solid var(--d3)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.tr{display:flex;gap:12px;align-items:center;font-size:13.5px;color:var(--l)}.tr b{display:block;color:#fff;font-size:14.5px}
+.tr i{flex:none;width:40px;height:40px;border-radius:10px;background:rgba(47,175,98,.16);display:grid;place-items:center}
+.tr svg{width:22px;height:22px;stroke:var(--g);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
-  .value-bar { display:flex; align-items:flex-start; gap:2.2rem; background:var(--card); border:1px solid var(--border); border-radius:var(--radius-lg); padding:2.1rem 2.4rem; }
-  @media (max-width:860px){ .value-bar{ flex-direction:column; gap:1.6rem; } }
-  .value-item { display:flex; gap:14px; flex:1; }
-  .value-icon { width:42px; height:42px; border-radius:10px; background:var(--teal-glow); border:1px solid var(--teal-border); display:flex; align-items:center; justify-content:center; flex-shrink:0; }
-  .value-item b { display:block; font-size:0.96rem; font-weight:700; margin-bottom:4px; }
-  .value-item span { font-size:0.83rem; color:var(--muted); line-height:1.55; }
-  .value-divider { width:1px; align-self:stretch; background:var(--border); }
-  @media (max-width:860px){ .value-divider{ display:none; } }
-  .dot-ok { width:6px; height:6px; border-radius:50%; background:var(--success); flex-shrink:0; }
+/* platform */
+.plat{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.shot{filter:drop-shadow(0 22px 40px rgba(0,0,0,.5))}
+.feat{list-style:none;margin:0 0 26px}
+.feat li{position:relative;padding-left:36px;margin-bottom:14px;color:var(--l)}
+.feat li:before{content:"✓";position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--g);color:#fff;text-align:center;font-weight:800;font-size:14px;line-height:24px}
+.feat b{color:#fff}
+.fgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+.fc{background:var(--d2);border:1px solid var(--d3);border-radius:var(--r);padding:22px}
+.alt .fc{background:var(--d1)}
+.fc i{width:44px;height:44px;border-radius:10px;background:var(--g);display:grid;place-items:center;margin-bottom:14px}
+.fc svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fc h3{font-size:16.5px;margin-bottom:6px}.fc p{color:var(--mut);font-size:14px}
 
-  /* Hero visual: pulsing coverage map */
-  /* SETORES */
-  .sectors-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1.25rem; margin-top:3rem; }
-  @media (max-width:900px){ .sectors-grid{ grid-template-columns:repeat(2,1fr); } }
-  @media (max-width:560px){ .sectors-grid{ grid-template-columns:1fr; } }
-  .sector-card { background:var(--card); border:1px solid var(--border); border-radius:var(--radius-lg); padding:1.8rem 1.5rem; transition:border-color .2s, transform .2s; }
-  .sector-card:hover { border-color:var(--teal-border); transform:translateY(-3px); }
-  .sector-icon { width:46px; height:46px; border-radius:11px; background:var(--teal-glow); border:1px solid var(--teal-border); display:flex; align-items:center; justify-content:center; margin-bottom:1.1rem; }
-  .sector-card h3 { font-size:1.02rem; font-weight:700; margin-bottom:0.5rem; font-family:'Source Serif 4',serif; }
-  .sector-card p { font-size:0.86rem; color:var(--muted); line-height:1.6; }
+/* paths */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.path{background:var(--d2);border:1px solid var(--d3);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.pimg{height:230px;position:relative;background:linear-gradient(135deg,#0f5a49,#1d2a26);overflow:hidden}
+.pimg img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pimg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,26,26,0) 40%,rgba(51,51,51,.95))}
+.pimg svg.ill{position:absolute;z-index:1;left:50%;top:46%;transform:translate(-50%,-50%);height:84%;width:auto;max-width:92%}
+.pin{padding:26px 28px 30px;border-top:4px solid var(--g);flex:1;display:flex;flex-direction:column;align-items:flex-start}
+.pin h3{font-size:25px;margin:4px 0 12px}
+.pin ul{list-style:none;margin:0 0 20px}.pin li{position:relative;padding-left:22px;margin:8px 0;color:var(--l)}
+.pin li:before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:50%;background:var(--g)}
+.pin .btn{margin-top:auto}
+.pin .cta-row{margin-top:auto}
 
-  /* TECNOLOGIAS */
-  .tech-alt { background:var(--bg2); }
-  .tech-grid { display:grid; grid-template-columns:1fr 1fr; gap:1.75rem; margin-top:3rem; }
-  @media (max-width:860px){ .tech-grid{ grid-template-columns:1fr; } }
-  .tech-card { background:var(--card); border:1px solid var(--border); border-radius:var(--radius-lg); padding:2.2rem; position:relative; overflow:hidden; }
-  .tech-card.pro { border-color:rgba(169,124,31,0.3); }
-  .tech-card.tag { border-color:rgba(74,124,78,0.3); }
-  .tech-kicker { font-size:0.72rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; padding:4px 12px; border-radius:100px; display:inline-block; margin-bottom:1.1rem; }
-  .tech-card.pro .tech-kicker { background:rgba(169,124,31,0.14); color:var(--amber); }
-  .tech-card.tag .tech-kicker { background:var(--success-glow); color:var(--success); }
-  .tech-card h3 { font-size:1.5rem; font-weight:700; margin-bottom:0.6rem; font-family:'Source Serif 4',serif; }
-  .tech-card .tech-desc { color:var(--muted); font-size:0.92rem; margin-bottom:1.6rem; line-height:1.65; }
-  .tech-specs { list-style:none; display:flex; flex-direction:column; gap:0.7rem; }
-  .tech-specs li { display:flex; justify-content:space-between; gap:1rem; font-size:0.85rem; padding-bottom:0.7rem; border-bottom:1px solid var(--border); }
-  .tech-specs li:last-child { border-bottom:none; padding-bottom:0; }
-  .tech-specs .k { color:var(--muted); }
-  .tech-specs .v { font-weight:600; text-align:right; }
-  .tech-card.pro .v.hl { color:var(--amber); }
-  .tech-card.tag .v.hl { color:var(--success); }
+/* equipamentos */
+.prod{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.pc{background:var(--d1);border:1px solid var(--d3);border-radius:16px;padding:26px}
+.pcv{height:210px;border-radius:12px;background:radial-gradient(circle at 50% 40%,#4a4a4a,#2a2a2a);display:grid;place-items:center;margin-bottom:20px}
+.pcv svg{height:84%;width:auto}
+.badge{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:4px 10px;border-radius:20px;background:rgba(47,175,98,.16);color:var(--g);margin-bottom:8px}
+.pc h3{font-size:24px;margin-bottom:6px}.pc p.d{color:var(--l);margin-bottom:16px}
+.spec{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:18px}
+.spec td{padding:8px 0;border-bottom:1px solid var(--d3);color:var(--l)}.spec td:first-child{color:var(--mut);width:42%}
+.price{font-size:26px;font-weight:800;color:var(--g);margin-bottom:12px}.price small{font-size:13.5px;color:var(--mut);font-weight:600}
+.combo{margin-top:26px;background:linear-gradient(90deg,rgba(47,175,98,.16),rgba(15,107,92,.2));border:1px solid rgba(47,175,98,.5);border-radius:16px;padding:26px 28px;display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:center}
+.combo h3{font-size:20px;margin-bottom:8px}.combo p{color:var(--l);font-size:14.5px}
+.combo ul{list-style:none}.combo li{position:relative;padding-left:30px;margin:8px 0;font-size:14.5px;color:var(--l)}
+.combo li:before{content:"✓";position:absolute;left:0;color:#fff;background:var(--g);width:21px;height:21px;border-radius:50%;text-align:center;font-size:12px;line-height:21px;font-weight:800}
 
-  /* COMBO CALLOUT */
-  .combo-box { margin-top:2.2rem; background:linear-gradient(135deg, rgba(15,107,92,0.07), rgba(74,124,78,0.05)); border:1px solid var(--teal-border); border-radius:var(--radius-lg); padding:2.2rem 2.4rem; }
-  .combo-box h4 { font-family:'Source Serif 4',serif; font-size:1.15rem; font-weight:700; margin-bottom:0.9rem; display:flex; align-items:center; gap:10px; }
-  .combo-list { list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:0.8rem 2rem; margin-top:1rem; }
-  @media (max-width:700px){ .combo-list{ grid-template-columns:1fr; } }
-  .combo-list li { font-size:0.87rem; color:var(--muted); display:flex; gap:10px; line-height:1.55; }
-  .combo-list li b { color:var(--text); font-weight:600; }
-  .check-ic { color:var(--success); flex-shrink:0; margin-top:2px; }
+/* frotas */
+.sgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:46px}
+.sc{background:var(--d1);border:1px solid var(--d3);border-radius:var(--r);padding:22px;border-top:3px solid var(--g)}
+.sc h3{font-size:17px;margin-bottom:6px}.sc p{color:var(--mut);font-size:14px}
+.wl{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.wl h3{font-size:22px;margin-bottom:10px}.wl p{color:var(--l);margin-bottom:14px}
+.roles{width:100%;border-collapse:collapse;font-size:14px;background:var(--d1);border-radius:var(--r);overflow:hidden}
+.roles th{background:var(--g2);text-align:left;padding:10px 14px;font-size:13px}
+.roles td{padding:10px 14px;border-top:1px solid var(--d3);color:var(--l)}.roles td:first-child{font-weight:700;color:#fff;white-space:nowrap}
+.pdf{margin-top:20px;display:flex;gap:16px;align-items:center;background:var(--d1);border:1px dashed var(--g);border-radius:var(--r);padding:16px 18px}
+.pdf b{display:block}.pdf span{color:var(--mut);font-size:14px}
 
-  /* PLATAFORMA */
-  .whitelabel-box { margin-top:2.5rem; background:var(--card); border:1px solid var(--border); border-radius:var(--radius-lg); padding:2.2rem 2.4rem; }
-  .whitelabel-box h4 { font-family:'Source Serif 4',serif; font-size:1.2rem; font-weight:600; margin-bottom:0.9rem; }
-  .wl-intro { color:var(--muted); font-size:0.92rem; line-height:1.7; max-width:760px; margin-bottom:1.8rem; }
-  .wl-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.4rem 1.8rem; }
-  @media (max-width:860px){ .wl-grid{ grid-template-columns:1fr 1fr; } }
-  @media (max-width:560px){ .wl-grid{ grid-template-columns:1fr; } }
-  .wl-item { border-left:2px solid var(--teal-border); padding-left:14px; }
-  .wl-label { font-size:0.85rem; font-weight:700; margin-bottom:4px; }
-  .wl-value { font-size:0.8rem; color:var(--muted); line-height:1.5; }
-  .platform-grid { display:grid; grid-template-columns:0.9fr 1.1fr; gap:3rem; align-items:start; margin-top:3rem; }
-  @media (max-width:900px){ .platform-grid{ grid-template-columns:1fr; } }
-  .role-table { width:100%; border-collapse:collapse; font-size:0.86rem; table-layout:fixed; }
-  .role-table th { text-align:left; color:var(--teal-bright); font-size:0.72rem; text-transform:uppercase; letter-spacing:0.06em; padding-bottom:0.9rem; border-bottom:1px solid var(--border); font-weight:700; }
-  .role-table th:first-child, .role-table td.role-name { width:34%; }
-  .role-table td { padding:1.1rem 0; border-bottom:1px solid var(--border); vertical-align:top; }
-  .role-table tr:last-child td { border-bottom:none; }
-  .role-name { font-weight:700; padding-right:1.5rem; }
-  .role-desc { color:var(--muted); line-height:1.6; }
-  .platform-features { list-style:none; display:flex; flex-direction:column; gap:1.1rem; }
-  .platform-features li { display:flex; gap:12px; font-size:0.92rem; color:var(--muted); line-height:1.6; }
-  .platform-features b { color:var(--text); display:block; font-weight:600; margin-bottom:2px; }
+/* band photo */
+.band{position:relative;padding:0;height:260px;background:#1d2a26 center/cover}
+.band:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(26,26,26,.92),rgba(15,107,92,.5))}
+.band .wrap{position:relative;height:100%;display:flex;align-items:center}
+.band h2{max-width:640px;margin:0}
 
-  /* SEGURANÇA / ANATEL */
-  .trust-grid { display:grid; grid-template-columns:1fr 1fr; gap:2rem; margin-top:3rem; }
-  @media (max-width:860px){ .trust-grid{ grid-template-columns:1fr; } }
-  .trust-card { background:var(--card); border:1px solid var(--border); border-radius:var(--radius-lg); padding:2rem; }
-  .trust-card h4 { font-family:'Source Serif 4',serif; font-size:1.1rem; font-weight:700; margin-bottom:0.8rem; }
-  .trust-card p { color:var(--muted); font-size:0.88rem; line-height:1.7; }
-  .anatel-num { display:inline-block; margin-top:1rem; font-family:'Source Serif 4',serif; font-weight:700; font-size:0.95rem; background:var(--bg2); border:1px solid var(--border); padding:8px 16px; border-radius:8px; letter-spacing:0.02em; }
+/* conformidade */
+.conf{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.cf{background:var(--d2);border:1px solid var(--d3);border-radius:var(--r);padding:26px}
+.cf h3{font-size:19px;margin-bottom:10px}.cf p{color:var(--l);font-size:14.5px;margin-bottom:12px}
+.anatel{display:inline-block;background:var(--d1);border:1px solid var(--g);color:var(--g);padding:7px 14px;border-radius:8px;font-weight:800;letter-spacing:.5px}
 
-  /* PROCESSO */
-  .process-steps { display:grid; grid-template-columns:repeat(4,1fr); gap:1.5rem; margin-top:3rem; counter-reset:step; }
-  @media (max-width:900px){ .process-steps{ grid-template-columns:1fr 1fr; } }
-  @media (max-width:560px){ .process-steps{ grid-template-columns:1fr; } }
-  .process-step { position:relative; padding-top:2.2rem; }
-  .process-step::before { counter-increment:step; content:counter(step); position:absolute; top:0; left:0; width:40px; height:40px; border-radius:10px; background:var(--teal-glow); border:1px solid var(--teal-border); color:var(--teal-bright); font-family:'Source Serif 4',serif; font-weight:700; display:flex; align-items:center; justify-content:center; font-size:1.05rem; }
-  .process-step h4 { font-size:0.98rem; font-weight:700; margin:1rem 0 0.5rem; font-family:'Source Serif 4',serif; }
-  .process-step p { font-size:0.85rem; color:var(--muted); line-height:1.6; }
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+.st{background:var(--d1);border:1px solid var(--d3);border-radius:var(--r);padding:22px;position:relative;counter-increment:s}
+.st:before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--g);font-weight:800;margin-bottom:12px}
+.st h3{font-size:16.5px;margin-bottom:6px}.st p{color:var(--mut);font-size:14px}
+.steps3{grid-template-columns:repeat(3,1fr)}
+.sh{font-size:20px;margin:34px 0 14px;display:flex;align-items:center;gap:10px}.sh:first-of-type{margin-top:0}
 
-  /* CTA FINAL */
-  .cta-final { background:var(--bg2); border-top:1px solid var(--border); border-bottom:1px solid var(--border); }
-  .cta-grid { display:grid; grid-template-columns:1fr 1fr; gap:3.5rem; align-items:start; }
-  @media (max-width:900px){ .cta-grid{ grid-template-columns:1fr; } }
-  .cta-copy h2 { font-size:clamp(1.7rem,3vw,2.2rem); margin-bottom:1rem; line-height:1.25; }
-  .cta-value-list { list-style:none; display:flex; flex-direction:column; gap:0.7rem; margin-bottom:1.8rem; }
-  .cta-value-list li { font-size:0.92rem; color:var(--text); display:flex; align-items:center; gap:10px; }
-  .cta-form { background:var(--card); border:1px solid var(--border); border-radius:var(--radius-lg); padding:2rem; display:flex; flex-direction:column; gap:1.1rem; }
-  .fg { display:flex; flex-direction:column; gap:6px; flex:1; }
-  .fg-row { display:flex; gap:1rem; }
-  @media (max-width:520px){ .fg-row{ flex-direction:column; } }
-  .fg label { font-size:0.78rem; color:var(--muted); font-weight:600; }
-  .fg input, .fg select { background:var(--bg2); border:1px solid var(--border); border-radius:8px; padding:11px 13px; color:var(--text); font-family:'Inter',sans-serif; font-size:0.92rem; outline:none; transition:border-color .2s; }
-  .fg input:focus, .fg select:focus { border-color:var(--teal-border); }
-  .fg select { cursor:pointer; }
-  .cta-box { text-align:center; max-width:640px; margin:0 auto; }
-  .cta-box h2 { font-size:clamp(1.8rem,3.4vw,2.4rem); margin-bottom:1rem; }
-  .cta-box p { color:var(--muted); margin-bottom:2.2rem; font-size:1.02rem; }
-  .cta-note { margin-top:1.6rem; font-size:0.82rem; color:var(--muted); }
+/* faq */
+.faq{max-width:820px}
+.faq details{background:var(--d2);border:1px solid var(--d3);border-radius:10px;margin-bottom:10px}
+.faq summary{padding:16px 20px;cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:14px}
+.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";color:var(--g);font-size:22px;line-height:1}
+.faq details[open] summary:after{content:"–"}
+.faq details p{padding:0 20px 18px;color:var(--l);font-size:15px}
+.faq h3.g{font-size:14px;letter-spacing:1.2px;text-transform:uppercase;color:var(--g);margin:26px 0 12px}
 
-  footer { padding:3rem 0 2.5rem; }
-  .footer-grid { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1.5rem; padding-top:2rem; border-top:1px solid var(--border); }
-  .footer-logo { font-size:1.1rem; font-weight:700; }
-  .footer-meta { font-size:0.8rem; color:var(--muted); line-height:1.7; }
-  .footer-links { display:flex; gap:1.6rem; font-size:0.85rem; color:var(--muted); list-style:none; }
+/* contato */
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.vl{list-style:none;margin:22px 0}.vl li{position:relative;padding-left:34px;margin:12px 0;color:var(--l)}
+.vl li:before{content:"✓";position:absolute;left:0;top:0;width:23px;height:23px;border-radius:50%;background:var(--g);text-align:center;line-height:23px;font-weight:800;font-size:13px}
+.note{color:var(--mut);font-size:14px}
+.form{background:var(--d2);border:1px solid var(--d3);border-radius:16px;padding:28px}
+.alt .form{background:var(--d1)}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--d0);padding:5px;border-radius:10px;margin-bottom:18px}
+.tabs button{background:none;border:0;color:var(--mut);font:700 14px 'Open Sans',sans-serif;padding:11px;border-radius:7px;cursor:pointer}
+.tabs button.on{background:var(--g);color:#fff}
+.fg{margin-bottom:14px}.fg label{display:block;font-size:13px;color:var(--mut);margin-bottom:5px;font-weight:600}
+.fg input,.fg select{width:100%;background:var(--d0);border:1px solid var(--d3);color:#fff;border-radius:8px;padding:12px 13px;font:15px 'Open Sans',sans-serif}
+.fg input:focus,.fg select:focus{outline:2px solid var(--g);border-color:var(--g)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hid{display:none}
+.form .btn{width:100%;margin-top:6px}.form small{display:block;text-align:center;color:var(--mut);font-size:12.5px;margin-top:12px}
 
-  ::selection { background:var(--teal-glow); }
+footer{background:var(--d0);border-top:1px solid var(--d3);padding:34px 0;color:var(--mut);font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer b{color:#fff}footer .lk{display:flex;gap:18px;flex-wrap:wrap}footer a:hover{color:var(--g)}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.5)}
+.wa svg{width:30px;height:30px;fill:#fff}
 
-  /* IMAGENS */
-  .photo { width:100%; object-fit:cover; border-radius:var(--radius-lg); border:1px solid var(--border); background:var(--bg2); }
-  .photo-hero { height:420px; }
-  .photo-band { height:300px; margin-top:2.2rem; }
-  .photo-pair { display:grid; grid-template-columns:1.25fr 1fr; gap:1.25rem; margin-top:2.2rem; }
-  .photo-pair .photo { height:320px; }
-  .photo-cta { height:230px; margin-top:1.8rem; }
-  .photo-credit { font-size:0.72rem; color:var(--muted); margin-top:0.5rem; }
-  @media (max-width:860px){ .photo-hero{ height:240px; } .photo-band{ height:200px; } .photo-pair{ grid-template-columns:1fr; } .photo-pair .photo{ height:220px; } }
-
-  /* NAV extra */
-  .nav-right { display:flex; align-items:center; gap:1.2rem; }
-  .logo { white-space:nowrap; }
-  .nav-links { gap:1.4rem; margin:0 1.5rem; }
-  .nav-links a { text-decoration:none; white-space:nowrap; }
-  @media (max-width:1180px){ .nav-links{ display:none; } }
-  .nav-login { font-size:0.86rem; font-weight:600; color:var(--teal); text-decoration:none; white-space:nowrap; }
-  .nav-login:hover { color:var(--teal-bright); }
-  @media (max-width:560px){ .nav-login{ display:none; } }
-
-  /* FUNCIONALIDADES */
-  .feat-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1.25rem; margin-top:3rem; }
-  @media (max-width:980px){ .feat-grid{ grid-template-columns:repeat(2,1fr); } }
-  @media (max-width:560px){ .feat-grid{ grid-template-columns:1fr; } }
-  .feat-card { background:var(--card); border:1px solid var(--border); border-radius:var(--radius-lg); padding:1.6rem 1.4rem; }
-  .feat-card .fi { width:42px; height:42px; border-radius:10px; background:var(--teal-glow); border:1px solid var(--teal-border); display:flex; align-items:center; justify-content:center; margin-bottom:1rem; color:var(--teal); }
-  .feat-card h3 { font-family:'Source Serif 4',serif; font-size:1.02rem; font-weight:700; margin-bottom:0.45rem; }
-  .feat-card p { font-size:0.85rem; color:var(--muted); line-height:1.6; }
-  .feat-stat { display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; margin-top:2rem; background:var(--card); border:1px solid var(--border); border-radius:var(--radius-lg); padding:1.6rem 2rem; }
-  .feat-stat .num { font-family:'Source Serif 4',serif; font-size:2.6rem; font-weight:700; color:var(--teal); line-height:1; }
-  .feat-stat .txt { flex:1; min-width:240px; font-size:0.92rem; color:var(--muted); line-height:1.6; }
-  .feat-stat .txt b { color:var(--text); }
-
-  /* FAQ */
-  .faq-list { margin-top:2.5rem; max-width:860px; display:flex; flex-direction:column; gap:0.8rem; }
-  .faq-list details { background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:1.1rem 1.4rem; }
-  .faq-list details[open] { border-color:var(--teal-border); }
-  .faq-list summary { cursor:pointer; font-weight:600; font-size:0.98rem; list-style:none; display:flex; justify-content:space-between; gap:1rem; }
-  .faq-list summary::-webkit-details-marker { display:none; }
-  .faq-list summary::after { content:'+'; color:var(--teal); font-weight:700; font-size:1.2rem; line-height:1; }
-  .faq-list details[open] summary::after { content:'−'; }
-  .faq-list details p { margin-top:0.8rem; font-size:0.9rem; color:var(--muted); line-height:1.7; }
-
-  /* WHATSAPP FLUTUANTE */
-  .wa-float { position:fixed; right:22px; bottom:22px; z-index:60; width:58px; height:58px; border-radius:50%; background:#25d366; display:flex; align-items:center; justify-content:center; box-shadow:0 6px 20px rgba(0,0,0,0.18); transition:transform .2s; }
-  .wa-float:hover { transform:scale(1.06); }
-  .footer-contact { font-size:0.85rem; margin-top:10px; display:flex; gap:1.2rem; flex-wrap:wrap; }
-  .footer-contact a { color:var(--teal); font-weight:600; text-decoration:none; }
+@media(max-width:980px){
+ .nav nav{display:none}.burger{display:block}.nav .acts .o{display:none}
+ .nav nav.open{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--d0);padding:14px 24px 20px;gap:14px;border-bottom:1px solid var(--d3)}
+ .hero .wrap,.plat,.two,.prod,.wl,.conf,.ct,.combo{grid-template-columns:1fr}
+ .trust .wrap,.fgrid,.sgrid,.steps{grid-template-columns:1fr 1fr}.steps3{grid-template-columns:1fr}
+ section{padding:54px 0}.hv{max-width:520px;margin:0 auto}
+}
+@media(max-width:560px){
+ .trust .wrap,.fgrid,.sgrid,.steps,.row{grid-template-columns:1fr}
+ .nav .acts .btn{display:none}.logo{font-size:19px}.band{height:220px}
+}
 </style>
 </head>
 <body>
 
+<!-- símbolos reutilizáveis -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <!-- painel da plataforma -->
+  <symbol id="dash" viewBox="0 0 640 400">
+   <rect width="640" height="400" rx="10" fill="#111"/>
+   <rect width="54" height="400" rx="10" fill="#222"/><rect x="40" width="14" height="400" fill="#222"/>
+   <g fill="none" stroke="#2FAF62" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="27" cy="34" r="9"/><path d="M19 80l7-8 6 5 9-11"/><path d="M19 118h16v14H19z"/><path d="M27 160a7 7 0 0 1 7 7v6h-14v-6a7 7 0 0 1 7-7z"/><path d="M19 210v12M27 200v22M35 214v8"/><circle cx="27" cy="262" r="6"/><path d="M27 300v10M20 330l7 5 7-5"/>
+   </g>
+   <rect x="54" width="186" height="400" fill="#333"/>
+   <rect x="64" y="12" width="124" height="26" rx="5" fill="#222"/><rect x="196" y="12" width="34" height="26" rx="5" fill="#2FAF62"/>
+   <g font-family="Open Sans,Arial,sans-serif" font-size="11" fill="#ddd">
+    <g transform="translate(64,54)"><rect width="166" height="30" rx="4" fill="#444"/><rect x="8" y="8" width="13" height="13" rx="3" fill="#2FAF62"/><text x="30" y="19">Van 01</text><circle cx="150" cy="15" r="5" fill="#2FAF62"/></g>
+    <g transform="translate(64,90)"><rect width="166" height="30" rx="4" fill="#444"/><rect x="8" y="8" width="13" height="13" rx="3" fill="#2FAF62"/><text x="30" y="19">Carro 02</text><circle cx="150" cy="15" r="5" fill="#f2c200"/></g>
+    <g transform="translate(64,126)"><rect width="166" height="30" rx="4" fill="#444"/><rect x="8" y="8" width="13" height="13" rx="3" fill="#2FAF62"/><text x="30" y="19">Caminhão 03</text><circle cx="150" cy="15" r="5" fill="#2FAF62"/></g>
+    <g transform="translate(64,162)"><rect width="166" height="30" rx="4" fill="#444"/><rect x="8" y="8" width="13" height="13" rx="3" fill="#2FAF62"/><text x="30" y="19">Moto 04</text><circle cx="150" cy="15" r="5" fill="#e53935"/></g>
+    <g transform="translate(64,198)"><rect width="166" height="30" rx="4" fill="#444"/><rect x="8" y="8" width="13" height="13" rx="3" fill="#2FAF62"/><text x="30" y="19">Carro 05</text><circle cx="150" cy="15" r="5" fill="#2FAF62"/></g>
+    <g transform="translate(64,234)"><rect width="166" height="30" rx="4" fill="#444"/><rect x="8" y="8" width="13" height="13" rx="3" fill="#2FAF62"/><text x="30" y="19">Van 06</text><circle cx="150" cy="15" r="5" fill="#f2c200"/></g>
+    <g transform="translate(64,270)"><rect width="166" height="30" rx="4" fill="#444"/><rect x="8" y="8" width="13" height="13" rx="3" fill="#2FAF62"/><text x="30" y="19">Tag 07</text><circle cx="150" cy="15" r="5" fill="#2FAF62"/></g>
+   </g>
+   <rect x="240" width="400" height="400" fill="#e6e2d6"/>
+   <g fill="none" stroke="#fff" stroke-linecap="round"><path d="M240 120C320 150 380 90 470 130S590 120 640 90" stroke-width="9"/><path d="M300 400C310 300 360 250 420 230S560 210 640 260" stroke-width="9"/><path d="M400 0C410 80 450 160 430 230" stroke-width="6"/><path d="M240 300C300 290 340 330 380 400" stroke-width="5"/></g>
+   <path d="M240 60C300 40 330 70 340 110" stroke="#cfc9b6" stroke-width="3" fill="none"/>
+   <path d="M290 170l110-32 70 40-14 80-120 18-60-40z" fill="rgba(15,107,92,.24)" stroke="#0f6b5c" stroke-width="3" stroke-dasharray="9 6"/>
+   <g stroke="#fff" stroke-width="3.5" fill="#2FAF62"><circle cx="360" cy="190" r="11"/><circle cx="470" cy="120" r="11"/><circle cx="520" cy="250" r="11"/><circle cx="330" cy="300" r="11"/></g>
+   <circle cx="360" cy="190" r="22" fill="#2FAF62" opacity=".22"/><circle cx="520" cy="250" r="22" fill="#2FAF62" opacity=".22"/>
+   <g font-family="Open Sans,Arial,sans-serif"><rect x="388" y="150" width="104" height="24" rx="5" fill="#222"/><text x="398" y="166" font-size="11" fill="#fff">Van 01 · 42 km/h</text></g>
+   <g font-family="Open Sans,Arial,sans-serif" font-size="11"><rect x="372" y="342" width="258" height="48" rx="8" fill="#222"/><rect x="382" y="352" width="116" height="28" rx="6" fill="#2FAF62"/><text x="398" y="370" fill="#fff" font-weight="700">Bloquear veículo</text><rect x="506" y="352" width="114" height="28" rx="6" fill="none" stroke="#2FAF62" stroke-width="2"/><text x="520" y="370" fill="#2FAF62" font-weight="700">Desbloquear</text></g>
+  </symbol>
+
+  <!-- notebook -->
+  <symbol id="laptop" viewBox="0 0 700 460">
+   <rect x="40" y="0" width="620" height="404" rx="16" fill="#555"/>
+   <rect x="52" y="12" width="596" height="380" rx="8" fill="#111"/>
+   <use href="#dash" x="54" y="14" width="592" height="376"/>
+   <path d="M0 418h700l-26 26q-4 6-14 6H40q-10 0-14-6z" fill="#6a6a6a"/><rect x="290" y="418" width="120" height="8" rx="4" fill="#4a4a4a"/>
+  </symbol>
+
+  <!-- celular -->
+  <symbol id="phone" viewBox="0 0 200 400">
+   <rect width="200" height="400" rx="34" fill="#555"/><rect x="8" y="8" width="184" height="384" rx="27" fill="#111"/>
+   <clipPath id="pc"><rect x="8" y="8" width="184" height="384" rx="27"/></clipPath>
+   <g clip-path="url(#pc)">
+    <rect x="8" y="8" width="184" height="384" fill="#e6e2d6"/>
+    <g fill="none" stroke="#fff" stroke-linecap="round"><path d="M8 130C60 150 110 100 192 140" stroke-width="9"/><path d="M60 392C70 300 110 250 192 230" stroke-width="9"/><path d="M130 8C130 80 120 130 100 190" stroke-width="6"/></g>
+    <path d="M40 330C60 290 90 270 100 220S120 160 150 130" stroke="#2FAF62" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="1 9"/>
+    <path d="M52 150l70-18 40 36-8 52-70 10-40-30z" fill="rgba(15,107,92,.25)" stroke="#0f6b5c" stroke-width="2.5" stroke-dasharray="7 5"/>
+    <circle cx="100" cy="190" r="22" fill="#2FAF62" opacity=".22"/><circle cx="100" cy="190" r="11" fill="#2FAF62" stroke="#fff" stroke-width="3.5"/>
+    <rect x="8" y="8" width="184" height="44" fill="#222"/>
+    <g font-family="Open Sans,Arial,sans-serif" fill="#fff"><circle cx="26" cy="32" r="5" fill="#2FAF62"/><text x="38" y="36" font-size="12" font-weight="700">Meu carro · online</text></g>
+    <rect x="8" y="286" width="184" height="106" fill="#222"/>
+    <g font-family="Open Sans,Arial,sans-serif"><text x="22" y="308" font-size="11" fill="#bbb">Última posição há 1 min</text><rect x="20" y="320" width="160" height="30" rx="7" fill="#2FAF62"/><text x="100" y="340" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">Bloquear veículo</text><rect x="20" y="357" width="160" height="26" rx="7" fill="none" stroke="#2FAF62" stroke-width="2"/><text x="100" y="375" font-size="12" font-weight="700" fill="#2FAF62" text-anchor="middle">Ver trajeto</text></g>
+   </g>
+   <rect x="72" y="14" width="56" height="12" rx="6" fill="#111"/>
+  </symbol>
+
+  <!-- TrackingYou PRO -->
+  <symbol id="pro" viewBox="0 0 260 180">
+   <path d="M130 170C130 140 80 150 30 120M130 170C130 150 200 150 240 130" stroke="#8a8a8a" stroke-width="4" fill="none" stroke-linecap="round"/>
+   <path d="M30 120l-10-6M240 130l10-4" stroke="#c0392b" stroke-width="5" stroke-linecap="round"/>
+   <rect x="40" y="20" width="180" height="118" rx="18" fill="#101010" stroke="#6b6b6b" stroke-width="3"/>
+   <rect x="40" y="20" width="180" height="118" rx="18" fill="url(#pg)"/>
+   <circle cx="198" cy="42" r="6" fill="#2FAF62"/><circle cx="198" cy="42" r="12" fill="#2FAF62" opacity=".25"/>
+   <g font-family="Open Sans,Arial,sans-serif" fill="#2FAF62" font-weight="800"><text x="62" y="70" font-size="26">PRO</text><text x="62" y="96" font-size="15" fill="#ddd">4G · GPS</text></g>
+   <g fill="none" stroke="#2FAF62" stroke-width="3" stroke-linecap="round"><path d="M150 100a14 14 0 0 1 28 0"/><path d="M143 100a21 21 0 0 1 42 0"/></g><circle cx="164" cy="106" r="3" fill="#2FAF62"/>
+   <rect x="62" y="110" width="60" height="6" rx="3" fill="#444"/>
+   <defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".12"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+  </symbol>
+
+  <!-- TAG+YOU -->
+  <symbol id="tag" viewBox="0 0 180 180">
+   <circle cx="90" cy="92" r="72" fill="#000" opacity=".35"/>
+   <circle cx="90" cy="88" r="70" fill="url(#tg)"/><circle cx="90" cy="88" r="58" fill="none" stroke="#9a9a9a" stroke-width="2"/>
+   <g font-family="Open Sans,Arial,sans-serif" text-anchor="middle"><text x="90" y="86" font-size="26" font-weight="800" fill="#2a2a2a">TAG</text><text x="90" y="112" font-size="22" font-weight="800" fill="#2FAF62">+YOU</text></g>
+   <circle cx="90" cy="30" r="5" fill="#888"/>
+   <defs><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f4"/><stop offset="1" stop-color="#a9a9a9"/></linearGradient></defs>
+  </symbol>
+
+  <!-- veículo individual -->
+  <symbol id="car" viewBox="0 -40 360 252">
+   <g fill="none" stroke="#2FAF62" stroke-width="5" stroke-linecap="round"><path d="M142 44a38 38 0 0 1 76 0"/><path d="M122 44a58 58 0 0 1 116 0" opacity=".6"/><path d="M102 44a78 78 0 0 1 156 0" opacity=".3"/></g>
+   <path d="M180 22a14 14 0 0 1 14 14c0 11-14 26-14 26s-14-15-14-26a14 14 0 0 1 14-14z" fill="#2FAF62" stroke="#fff" stroke-width="3"/><circle cx="180" cy="36" r="5" fill="#fff"/>
+   <path d="M44 150l12-38c4-12 12-18 26-20l50-5c8-9 20-14 34-14h40c16 0 28 6 38 17l22 22 18 8c8 4 12 10 12 18v14c0 6-4 10-10 10H52c-6 0-10-4-8-12z" fill="#e8e8e8" stroke="#888" stroke-width="3" transform="translate(0,28)"/>
+   <path d="M150 112h48l24 24h-96z" fill="#8bd0ea" opacity=".85" transform="translate(0,2)"/>
+   <circle cx="104" cy="186" r="22" fill="#222" stroke="#999" stroke-width="5"/><circle cx="104" cy="186" r="8" fill="#888"/>
+   <circle cx="264" cy="186" r="22" fill="#222" stroke="#999" stroke-width="5"/><circle cx="264" cy="186" r="8" fill="#888"/>
+  </symbol>
+
+  <!-- frota -->
+  <symbol id="fleet" viewBox="0 0 420 200">
+   <rect x="150" y="6" width="120" height="54" rx="10" fill="#222" stroke="#2FAF62" stroke-width="3"/>
+   <g font-family="Open Sans,Arial,sans-serif" text-anchor="middle"><text x="210" y="30" font-size="12" fill="#2FAF62" font-weight="800">PLATAFORMA</text><text x="210" y="48" font-size="11" fill="#ddd">painel único</text></g>
+   <g stroke="#2FAF62" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round" fill="none"><path d="M180 60L80 120"/><path d="M210 60V120"/><path d="M240 60L340 120"/></g>
+   <g fill="#2FAF62" stroke="#fff" stroke-width="3"><circle cx="80" cy="112" r="9"/><circle cx="210" cy="112" r="9"/><circle cx="340" cy="112" r="9"/></g>
+   <!-- caminhão -->
+   <g transform="translate(14,130)"><rect x="0" y="0" width="86" height="44" rx="4" fill="#e8e8e8" stroke="#888" stroke-width="2.5"/><path d="M86 12h26l16 18v14H86z" fill="#cfcfcf" stroke="#888" stroke-width="2.5"/><circle cx="26" cy="48" r="12" fill="#222" stroke="#999" stroke-width="4"/><circle cx="106" cy="48" r="12" fill="#222" stroke="#999" stroke-width="4"/></g>
+   <!-- van -->
+   <g transform="translate(160,130)"><path d="M0 44V12q0-8 8-8h58l26 18h14q8 0 8 8v14z" fill="#e8e8e8" stroke="#888" stroke-width="2.5"/><path d="M72 10h14l16 14H72z" fill="#8bd0ea" opacity=".85"/><circle cx="26" cy="48" r="12" fill="#222" stroke="#999" stroke-width="4"/><circle cx="90" cy="48" r="12" fill="#222" stroke="#999" stroke-width="4"/></g>
+   <!-- carro -->
+   <g transform="translate(300,136)"><path d="M0 38l8-18q4-8 12-9l22-3q8-9 20-9h20q12 0 20 8l10 10 10 3q6 2 6 8v10z" fill="#e8e8e8" stroke="#888" stroke-width="2.5"/><circle cx="26" cy="42" r="11" fill="#222" stroke="#999" stroke-width="4"/><circle cx="88" cy="42" r="11" fill="#222" stroke="#999" stroke-width="4"/></g>
+  </symbol>
+
+  <!-- ícones -->
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 0 1 12 0v6l2 2H4z"/><path d="M10 21a2 2 0 0 0 4 0"/></symbol>
+  <symbol id="i-fence" viewBox="0 0 24 24"><path d="M4 7l8-4 8 4v10l-8 4-8-4z"/><circle cx="12" cy="12" r="2.5"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4"/><path d="M4 20h16"/><path d="M8 15l4-5 3 3 5-7"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 10h18"/><path d="M16 15h2"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7M12 17h.01"/></symbol>
+ </defs>
+</svg>
+
 <header>
-  <div class="container">
-    <nav>
-      <div class="logo">Tracking<span>You</span><span class="logo-tag">Empresas</span></div>
-      <ul class="nav-links">
-        <li><a href="#tecnologias">Tecnologias</a></li>
-        <li><a href="#plataforma">Plataforma</a></li>
-        <li><a href="#funcionalidades">Funcionalidades</a></li>
-        <li><a href="#processo">Como funciona</a></li>
-        <li><a href="#duvidas">Dúvidas</a></li>
-      </ul>
-      <div class="nav-right">
-        <a href="https://app.tracking-you.com" class="nav-login" target="_blank" rel="noopener">Acessar plataforma</a>
-        <a href="#contato" class="nav-cta">Agendar reunião</a>
-      </div>
-    </nav>
+ <div class="wrap nav">
+  <a class="logo" href="#topo" aria-label="TrackingYou">
+   <svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#2FAF62"/><path d="M16 7a6.5 6.5 0 0 0-6.5 6.5C9.5 18.4 16 25 16 25s6.5-6.6 6.5-11.5A6.5 6.5 0 0 0 16 7z" fill="#fff"/><circle cx="16" cy="13.5" r="2.4" fill="#2FAF62"/></svg>
+   <span>Tracking<b>You</b></span>
+  </a>
+  <nav id="menu">
+   <a href="#individual">Veículo individual</a>
+   <a href="#frotas">Frotas e empresas</a>
+   <a href="#plataforma">Plataforma</a>
+   <a href="#equipamentos">Equipamentos</a>
+   <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <div class="acts">
+   <a class="btn o sm" href="https://app.tracking-you.com" target="_blank" rel="noopener">Acessar plataforma</a>
+   <a class="btn sm" href="#contato">Falar com a gente</a>
   </div>
+  <button class="burger" id="burger" aria-label="Menu">☰</button>
+ </div>
 </header>
 
-<section class="hero">
-  <div class="container">
-    <div class="hero-grid" style="max-width:760px;">
-      <div>
-        <div class="badge">Rastreamento corporativo &amp; institucional</div>
-        <h1>Uma plataforma, <em>duas tecnologias</em>, cobertura completa para sua operação.</h1>
-        <p class="sub">A TrackingYou reúne rastreamento veicular 4G e tags sem chip em um único sistema de gestão — white label, com controle de acesso por equipe, pronto para frotas, setor público e operações de qualquer porte.</p>
-        <div class="hero-ctas">
-          <a href="#contato" class="btn-primary">Agendar reunião comercial →</a>
-          <a href="#tecnologias" class="btn-ghost">Ver as tecnologias</a>
-        </div>
-        <div class="hero-trust">
-          <span><span class="dot-ok"></span> Homologado Anatel</span>
-          <span><span class="dot-ok"></span> Plataforma white label</span>
-          <span><span class="dot-ok"></span> Suporte dedicado</span>
-        </div>
-      </div>
-    </div>
+<main id="topo">
+
+<!-- HERO -->
+<section class="hero" style="padding:64px 0 72px">
+ <div class="bgph" id="heroPh"></div>
+ <div class="wrap">
+  <div>
+   <div class="eyebrow">Rastreamento e bloqueio veicular</div>
+   <h1>Rastreie e <span>bloqueie</span> seu veículo ou sua frota, em tempo real.</h1>
+   <p class="lead">Plataforma própria com localização ao vivo, bloqueio remoto, cerca virtual e alertas antifurto. Acompanhe pelo app (iOS e Android) ou pelo computador.</p>
+   <div class="cta-row">
+    <a class="btn" href="#individual">Proteger meu veículo</a>
+    <a class="btn o" href="#frotas">Atendimento para frotas</a>
+   </div>
+   <div class="chips"><span>Localização ao vivo</span><span>Bloqueio remoto</span><span>Cerca virtual</span><span>Alertas antifurto</span></div>
   </div>
+  <div class="hv" aria-hidden="true">
+   <svg class="lap" viewBox="0 0 700 460"><use href="#laptop"/></svg>
+   <svg class="ph" viewBox="0 0 200 400"><use href="#phone"/></svg>
+   <svg class="dv" viewBox="0 0 260 180"><use href="#pro"/></svg>
+  </div>
+ </div>
 </section>
 
-<section style="padding:0 0 4rem;">
-  <div class="container">
-    <img class="photo photo-hero" src="https://images.unsplash.com/photo-1531683760080-7bb28a630bd7?auto=format&fit=crop&q=70&w=1200" srcset="https://images.unsplash.com/photo-1531683760080-7bb28a630bd7?auto=format&fit=crop&q=70&w=640 640w, https://images.unsplash.com/photo-1531683760080-7bb28a630bd7?auto=format&fit=crop&q=70&w=1200 1200w, https://images.unsplash.com/photo-1531683760080-7bb28a630bd7?auto=format&fit=crop&q=70&w=1800 1800w" sizes="(max-width:900px) 100vw, 1180px" alt="Vista aérea de caminhões em um pátio de carga" decoding="async">
-    <div style="height:2rem"></div>
-    <div class="value-bar">
-      <div class="value-item">
-        <div class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="12" rx="2" stroke="#0f6b5c" stroke-width="1.6"/><path d="M8 20h8M12 16v4" stroke="#0f6b5c" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-        <div><b>Software próprio</b><span>Plataforma de gestão desenvolvida e mantida por nós — não é revenda de sistema de terceiros.</span></div>
-      </div>
-      <div class="value-divider"></div>
-      <div class="value-item">
-        <div class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="7" y="2" width="10" height="17" rx="2" stroke="#0f6b5c" stroke-width="1.6"/><circle cx="12" cy="16" r="0.6" fill="#0f6b5c"/><path d="M9 21h6" stroke="#0f6b5c" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-        <div><b>Hardware próprio</b><span>Rastreadores e tags fornecidos e homologados por nós, do fabricante direto pra sua operação.</span></div>
-      </div>
-      <div class="value-divider"></div>
-      <div class="value-item">
-        <div class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z" stroke="#0f6b5c" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
-        <div><b>Um único fornecedor</b><span>Equipamento, plataforma e suporte técnico sob o mesmo contrato — sem terceirizar responsabilidade.</span></div>
-      </div>
-    </div>
-  </div>
-</section>
+<!-- CONFIANÇA -->
+<div class="trust"><div class="wrap">
+ <div class="tr"><i><svg><use href="#i-shield"/></svg></i><div><b>Homologado Anatel</b>Equipamento com registro público</div></div>
+ <div class="tr"><i><svg><use href="#i-code"/></svg></i><div><b>Software próprio</b>Plataforma desenvolvida por nós</div></div>
+ <div class="tr"><i><svg><use href="#i-chip"/></svg></i><div><b>Hardware próprio</b>Rastreadores e tags fornecidos por nós</div></div>
+ <div class="tr"><i><svg><use href="#i-help"/></svg></i><div><b>Suporte dedicado</b>Equipamento, plataforma e suporte juntos</div></div>
+</div></div>
 
-<section id="setores">
-  <div class="container">
-    <div class="section-eyebrow">Setores atendidos</div>
-    <h2 class="section-title">Feito para operações que não podem perder o rastro do que é essencial.</h2>
-    <p class="section-sub">De frotas municipais a operações de segurança patrimonial, a plataforma se adapta ao tamanho e à estrutura de cada cliente.</p>
-    <div class="sectors-grid">
-      <div class="sector-card">
-        <div class="sector-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 17h1a2 2 0 1 0 4 0h6a2 2 0 1 0 4 0h1a1 1 0 0 0 1-1v-4l-2-4h-4V6H6a2 2 0 0 0-2 2v9z" stroke="#0f6b5c" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
-        <h3>Setor Público</h3>
-        <p>Gestão de frota, viaturas e ambulâncias para órgãos públicos, com plataforma white label e controle por secretaria ou departamento.</p>
-      </div>
-      <div class="sector-card">
-        <div class="sector-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="7" width="14" height="10" rx="1.5" stroke="#0f6b5c" stroke-width="1.6"/><path d="M17 10h2.5L21 13v4h-4" stroke="#0f6b5c" stroke-width="1.6" stroke-linejoin="round"/><circle cx="7.5" cy="17.5" r="1.5" stroke="#0f6b5c" stroke-width="1.6"/><circle cx="16.5" cy="17.5" r="1.5" stroke="#0f6b5c" stroke-width="1.6"/></svg></div>
-        <h3>Frotas e Logística</h3>
-        <p>Rastreamento em tempo real, cerca virtual e bloqueio remoto para dezenas ou milhares de veículos.</p>
-      </div>
-      <div class="sector-card">
-        <div class="sector-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" stroke="#0f6b5c" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
-        <h3>Segurança Patrimonial</h3>
-        <p>Camada extra de proteção com tags para bens e equipamentos sensíveis a extravio ou furto.</p>
-      </div>
-      <div class="sector-card">
-        <div class="sector-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="13" rx="1.5" stroke="#0f6b5c" stroke-width="1.6"/><path d="M8 21h8M12 17v4" stroke="#0f6b5c" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-        <h3>Empresas e Ativos</h3>
-        <p>Controle centralizado de veículos e equipamentos móveis, com relatórios por departamento.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="tecnologias" class="tech-alt">
-  <div class="container">
-    <div class="section-eyebrow">As duas tecnologias</div>
-    <h2 class="section-title">Rastreamento ativo e rastreamento passivo, sob o mesmo painel.</h2>
-    <p class="section-sub">Cada operação tem uma necessidade diferente. Por isso a TrackingYou combina duas tecnologias complementares, e não uma solução única forçada a todo cenário.</p>
-
-    <div class="tech-grid">
-      <div class="tech-card pro">
-        <div class="tech-kicker">Rastreamento ativo</div>
-        <h3>TrackingYou PRO</h3>
-        <p class="tech-desc">Rastreador veicular 4G/GSM com chip M2M próprio. Instalado fisicamente no veículo, permite ação remota e monitoramento contínuo — a escolha para frotas e viaturas.</p>
-        <ul class="tech-specs">
-          <li><span class="k">Conectividade</span><span class="v hl">4G / GSM (chip M2M)</span></li>
-          <li><span class="k">Instalação</span><span class="v">Física, com fiação</span></li>
-          <li><span class="k">Bloqueio remoto</span><span class="v">Sim</span></li>
-          <li><span class="k">Cerca virtual</span><span class="v">Sim</span></li>
-          <li><span class="k">Bateria de backup</span><span class="v">Até 6h sem energia do veículo</span></li>
-          <li><span class="k">Indicado para</span><span class="v">Frota veicular</span></li>
-        </ul>
-      </div>
-
-      <div class="tech-card tag">
-        <div class="tech-kicker">Rastreamento passivo</div>
-        <h3>TAG+YOU</h3>
-        <p class="tech-desc">Tag compacta, sem chip, que utiliza a rede Find My da Apple — milhões de dispositivos formando uma rede de localização passiva. Sem instalação, sem fiação.</p>
-        <ul class="tech-specs">
-          <li><span class="k">Conectividade</span><span class="v hl">Bluetooth + rede Find My</span></li>
-          <li><span class="k">Instalação</span><span class="v">Nenhuma — plug-and-play</span></li>
-          <li><span class="k">Plano de dados</span><span class="v">Não requer</span></li>
-          <li><span class="k">Bateria</span><span class="v">Até 3 anos</span></li>
-          <li><span class="k">Resistência</span><span class="v">IP67 (à prova d'água)</span></li>
-          <li><span class="k">Indicado para</span><span class="v">Bens e equipamentos</span></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="combo-box">
-      <h4><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2l2.5 6.5L21 11l-6.5 2.5L12 20l-2.5-6.5L3 11l6.5-2.5L12 2z" fill="#0f6b5c"/></svg> Uso combinado: uma camada extra de proteção</h4>
-      <p style="color:var(--muted); font-size:0.9rem; line-height:1.7;">Em furtos e roubos de veículo, bloqueadores de sinal (populares como "chupa-cabra" ou jammers) podem neutralizar temporariamente rastreadores GSM/GPS. Para operações críticas, recomendamos instalar as duas tecnologias no mesmo veículo:</p>
-      <ul class="combo-list">
-        <li><span class="check-ic">✓</span><span><b>Redundância real</b> — se um sinal for comprometido, o outro continua ativo, por operar em frequência distinta.</span></li>
-        <li><span class="check-ic">✓</span><span><b>Ativo + passivo</b> — o PRO permite ação remota; a TAG+YOU garante rastreamento mesmo sem conexão celular.</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section style="padding:2.6rem 0; background:var(--card); border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
-  <div class="container" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1.5rem;">
-    <div>
-      <div style="font-family:'Source Serif 4',serif; font-weight:700; font-size:1.15rem; margin-bottom:4px;">Quer ver qual tecnologia se encaixa na sua operação?</div>
-      <div style="color:var(--muted); font-size:0.9rem;">15 minutos com nosso time comercial já esclarecem o cenário e o próximo passo.</div>
-    </div>
-    <a href="#contato" class="btn-primary" style="white-space:nowrap;">Agendar reunião →</a>
-  </div>
-</section>
-
+<!-- PLATAFORMA -->
 <section id="plataforma">
-  <div class="container">
-    <div class="section-eyebrow">Plataforma de gestão</div>
-    <h2 class="section-title">White label, com a hierarquia de acesso que sua organização já usa.</h2>
-    <p class="section-sub">A plataforma pode operar com a identidade da sua empresa ou instituição — logotipo, nome do sistema e cores — enquanto sua equipe administra tudo com total autonomia.</p>
-    <div class="photo-pair">
-      <img class="photo" src="https://images.unsplash.com/photo-1700934509422-075b6e2830bb?auto=format&fit=crop&q=70&w=1200" srcset="https://images.unsplash.com/photo-1700934509422-075b6e2830bb?auto=format&fit=crop&q=70&w=640 640w, https://images.unsplash.com/photo-1700934509422-075b6e2830bb?auto=format&fit=crop&q=70&w=1200 1200w, https://images.unsplash.com/photo-1700934509422-075b6e2830bb?auto=format&fit=crop&q=70&w=1800 1800w" sizes="(max-width:860px) 100vw, 650px" alt="Painel de veículo com mapa de rastreamento na tela" loading="lazy" decoding="async">
-      <img class="photo" src="https://images.unsplash.com/photo-1604357209793-fca5dca89f97?auto=format&fit=crop&q=70&w=1200" srcset="https://images.unsplash.com/photo-1604357209793-fca5dca89f97?auto=format&fit=crop&q=70&w=640 640w, https://images.unsplash.com/photo-1604357209793-fca5dca89f97?auto=format&fit=crop&q=70&w=1200 1200w, https://images.unsplash.com/photo-1604357209793-fca5dca89f97?auto=format&fit=crop&q=70&w=1800 1800w" sizes="(max-width:860px) 100vw, 520px" alt="Celular exibindo mapa com rota em uma estrada" loading="lazy" decoding="async">
-    </div>
-
-    <div class="whitelabel-box">
-      <h4>O que significa "white label" na prática</h4>
-      <p class="wl-intro">A tecnologia por trás é da TrackingYou, mas quem usa o sistema no dia a dia — sua equipe, seus motoristas, seus fiscais — enxerga a marca da sua empresa ou instituição, não a nossa. É o mesmo modelo usado por bancos digitais que rodam sobre infraestrutura de terceiros: o cliente final não sabe, nem precisa saber, quem está por trás.</p>
-      <div class="wl-grid">
-        <div class="wl-item">
-          <div class="wl-label">Nome do sistema</div>
-          <div class="wl-value">Ex: "SIGA — Sistema de Gestão" em vez de "TrackingYou"</div>
-        </div>
-        <div class="wl-item">
-          <div class="wl-label">Logotipo e ícone do app</div>
-          <div class="wl-value">Sua marca na tela de login, no app mobile e nos relatórios</div>
-        </div>
-        <div class="wl-item">
-          <div class="wl-label">Paleta de cores</div>
-          <div class="wl-value">Interface adaptada às cores institucionais da sua organização</div>
-        </div>
-        <div class="wl-item">
-          <div class="wl-label">Domínio próprio</div>
-          <div class="wl-value">Ex: rastreamento.suaempresa.com.br, em vez de um subdomínio nosso</div>
-        </div>
-        <div class="wl-item">
-          <div class="wl-label">E-mails automáticos</div>
-          <div class="wl-value">Notificações e alertas enviados com o remetente da sua marca</div>
-        </div>
-        <div class="wl-item">
-          <div class="wl-label">Suporte nos bastidores</div>
-          <div class="wl-value">A TrackingYou continua responsável pela infraestrutura e manutenção</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="platform-grid">
-      <div>
-        <table class="role-table">
-          <tr><th>Perfil</th><th>Acesso</th></tr>
-          <tr><td class="role-name">Administrador</td><td class="role-desc">Controle total — cria usuários, define permissões, vê toda a operação</td></tr>
-          <tr><td class="role-name">Gerente</td><td class="role-desc">Gerencia veículos, bens e equipe do seu setor ou departamento</td></tr>
-          <tr><td class="role-name">Operador</td><td class="role-desc">Acompanhamento do dia a dia: localização, alertas, histórico</td></tr>
-          <tr><td class="role-name">Consulta</td><td class="role-desc">Somente leitura — auditoria, transparência, órgãos de controle</td></tr>
-        </table>
-      </div>
-      <ul class="platform-features">
-        <li>
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="flex-shrink:0; margin-top:2px;"><rect x="3" y="4" width="18" height="14" rx="2" stroke="#0f6b5c" stroke-width="1.6"/><path d="M8 21h8M12 18v3" stroke="#0f6b5c" stroke-width="1.6" stroke-linecap="round"/></svg>
-          <span><b>Web e aplicativo mobile</b>Mesmo controle de permissões nas duas plataformas, iOS e Android, sem custo adicional por usuário.</span>
-        </li>
-        <li>
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="flex-shrink:0; margin-top:2px;"><path d="M4 19V10M10 19V5M16 19v-7M20 19H4" stroke="#0f6b5c" stroke-width="1.6" stroke-linecap="round"/></svg>
-          <span><b>Relatórios segmentados</b>Por usuário, secretaria, departamento ou veículo — exportáveis para auditoria e prestação de contas.</span>
-        </li>
-        <li>
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="flex-shrink:0; margin-top:2px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#0f6b5c" stroke-width="1.6" stroke-linejoin="round"/></svg>
-          <span><b>Trilha de auditoria</b>Toda ação registrada na plataforma, para transparência interna e prestação de contas a órgãos de controle.</span>
-        </li>
-        <li>
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="flex-shrink:0; margin-top:2px;"><rect x="4" y="4" width="7" height="7" rx="1.2" stroke="#0f6b5c" stroke-width="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.2" stroke="#0f6b5c" stroke-width="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.2" stroke="#0f6b5c" stroke-width="1.6"/><rect x="13" y="13" width="7" height="7" rx="1.2" stroke="#0f6b5c" stroke-width="1.6"/></svg>
-          <span><b>Organização por setor</b>Segmentação por secretaria, filial ou departamento, cada um com seus próprios veículos e usuários.</span>
-        </li>
-      </ul>
-    </div>
+ <div class="wrap">
+  <div class="plat">
+   <svg class="shot" viewBox="0 0 640 400" role="img" aria-label="Painel da plataforma TrackingYou com mapa, lista de veículos e botão de bloqueio"><use href="#dash"/></svg>
+   <div>
+    <div class="eyebrow">Plataforma TrackingYou</div>
+    <h2>Rastreio e bloqueio em uma só plataforma</h2>
+    <p class="sub" style="margin-bottom:22px">Um único painel, do carro particular à frota inteira. Funciona no navegador e no aplicativo para iOS e Android, com as mesmas permissões.</p>
+    <ul class="feat">
+     <li><b>Mapa em tempo real</b> com todos os veículos, posição, velocidade e status</li>
+     <li><b>Bloqueio e desbloqueio</b> à distância, direto da plataforma ou do celular</li>
+     <li><b>Cercas virtuais</b> com alerta de entrada e saída e limite de velocidade por região</li>
+     <li><b>Alertas antifurto</b>: veículo em movimento, bateria violada e detecção de jammer</li>
+     <li><b>Mais de 80 relatórios</b> de trajetos, paradas, velocidade e quilometragem</li>
+    </ul>
+    <div class="cta-row"><a class="btn" href="https://app.tracking-you.com" target="_blank" rel="noopener">Acessar plataforma</a><a class="btn o" href="https://wa.me/5511975837457?text=Ol%C3%A1!%20Quero%20ver%20uma%20demonstra%C3%A7%C3%A3o%20da%20plataforma%20TrackingYou." target="_blank" rel="noopener">Ver demonstração</a></div>
+   </div>
   </div>
+
+  <div class="fgrid" id="funcionalidades">
+   <div class="fc"><i><svg><use href="#i-pin"/></svg></i><h3>Localização em tempo real</h3><p>Veículos no mapa com posição, velocidade e status, pelo computador ou pelo app.</p></div>
+   <div class="fc"><i><svg><use href="#i-lock"/></svg></i><h3>Bloqueio remoto</h3><p>Bloqueie e desbloqueie o veículo à distância, em poucos toques.</p></div>
+   <div class="fc"><i><svg><use href="#i-bell"/></svg></i><h3>Alertas antifurto</h3><p>Aviso de veículo em movimento, bateria do rastreador violada e detecção de jammer.</p></div>
+   <div class="fc"><i><svg><use href="#i-fence"/></svg></i><h3>Cercas virtuais</h3><p>Áreas no mapa com alerta de entrada e saída e limite de velocidade por região.</p></div>
+   <div class="fc"><i><svg><use href="#i-chart"/></svg></i><h3>Mais de 80 relatórios</h3><p>Trajetos, paradas, velocidade, quilometragem, ignição e tempo de direção, com envio agendado.</p></div>
+   <div class="fc"><i><svg><use href="#i-user"/></svg></i><h3>Motoristas</h3><p>Cadastro de condutores e relatórios de condução por motorista.</p></div>
+   <div class="fc"><i><svg><use href="#i-wallet"/></svg></i><h3>Despesas da frota</h3><p>Gastos por veículo: combustível, manutenção e outros custos.</p></div>
+   <div class="fc"><i><svg><use href="#i-box"/></svg></i><h3>Entregas e coletas</h3><p>Tarefas com status atualizado automaticamente pela posição do veículo.</p></div>
+  </div>
+ </div>
 </section>
 
-<section id="funcionalidades">
-  <div class="container">
-    <div class="section-eyebrow">Funcionalidades</div>
-    <h2 class="section-title">Tudo o que sua equipe controla em um só painel.</h2>
-    <p class="section-sub">Recursos disponíveis na web e no aplicativo para iOS e Android, com o mesmo controle de permissões.</p>
-    <img class="photo photo-band" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=70&w=1200" srcset="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=70&w=640 640w, https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=70&w=1200 1200w, https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=70&w=1800 1800w" sizes="(max-width:900px) 100vw, 1180px" alt="Tela com gráficos e relatórios de desempenho" loading="lazy" decoding="async">
-    <div class="feat-grid">
-      <div class="feat-card"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div><h3>Localização em tempo real</h3><p>Todos os veículos no mapa, com posição, velocidade e status, pelo computador ou pelo app.</p></div>
-      <div class="feat-card"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>Bloqueio remoto</h3><p>Bloqueie e desbloqueie o veículo à distância, direto da plataforma ou do celular.</p></div>
-      <div class="feat-card"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 21h20L12 3z"/><path d="M12 10v5M12 18h.01"/></svg></div><h3>Alertas antifurto</h3><p>Aviso de veículo em movimento, bateria do rastreador violada e detecção de jammer.</p></div>
-      <div class="feat-card"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7l5-3 6 3 5-3v13l-5 3-6-3-5 3V7z"/><path d="M9 4v13M15 7v13"/></svg></div><h3>Cercas virtuais</h3><p>Áreas no mapa com alerta de entrada e saída e limite de velocidade por região.</p></div>
-      <div class="feat-card"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Mais de 80 relatórios</h3><p>Trajetos, paradas, velocidade, quilometragem, ignição e tempo de direção, com envio agendado.</p></div>
-      <div class="feat-card"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg></div><h3>Motoristas</h3><p>Cadastro de condutores e relatórios de condução por motorista.</p></div>
-      <div class="feat-card"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div><h3>Despesas da frota</h3><p>Controle de gastos por veículo: combustível, manutenção e outros custos.</p></div>
-      <div class="feat-card"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></div><h3>Entregas e coletas</h3><p>Tarefas com status atualizado automaticamente pela posição do veículo.</p></div>
+<!-- ATENDIMENTO -->
+<section class="alt" id="atendimento">
+ <div class="wrap">
+  <div class="eyebrow">Atendimento</div>
+  <h2>Para o seu veículo ou para a sua frota</h2>
+  <p class="sub">A mesma tecnologia, com atendimento sob medida para cada necessidade.</p>
+  <div class="two">
+   <article class="path" id="individual">
+    <div class="pimg">
+     <img class="ph" src="https://images.unsplash.com/photo-1604357209793-fca5dca89f97?auto=format&fit=crop&q=70&w=900" alt="Celular exibindo mapa com rota em uma estrada" loading="lazy" onerror="this.remove()">
+     <svg class="ill" viewBox="0 0 360 252" aria-hidden="true"><use href="#car"/></svg>
     </div>
-    <div class="feat-stat">
-      <div class="num">PDF</div>
-      <div class="txt"><b>Apresentação completa da TrackingYou.</b> Baixe e compartilhe com sua equipe ou com quem decide a contratação.</div>
-      <a href="trackingyou-apresentacao.pdf" class="btn-ghost" download>Baixar apresentação ↓</a>
+    <div class="pin">
+     <div class="eyebrow">Veículo individual</div>
+     <h3>Para o seu veículo</h3>
+     <ul>
+      <li>Rastreador 4G com bloqueio remoto ou tag sem mensalidade</li>
+      <li>Acompanhe a localização pelo celular, a qualquer hora</li>
+      <li>Compra e atendimento direto pelo WhatsApp</li>
+     </ul>
+     <div class="cta-row"><a class="btn" href="#equipamentos">Ver equipamentos</a><a class="btn o" href="#contato" data-tipo="ind">Pedir atendimento</a></div>
     </div>
+   </article>
+   <article class="path" id="frotas">
+    <div class="pimg">
+     <img class="ph" src="https://images.unsplash.com/photo-1531683760080-7bb28a630bd7?auto=format&fit=crop&q=70&w=900" alt="Vista aérea de caminhões em um pátio de carga" loading="lazy" onerror="this.remove()">
+     <svg class="ill" viewBox="0 0 420 200" aria-hidden="true"><use href="#fleet"/></svg>
+    </div>
+    <div class="pin">
+     <div class="eyebrow">Frotas e empresas</div>
+     <h3>Para frotas, locadoras e instituições</h3>
+     <ul>
+      <li>Painel único com vários veículos e usuários, com níveis de acesso</li>
+      <li>Relatórios, cercas virtuais e controle de motoristas e despesas</li>
+      <li>Proposta por volume, com atendimento comercial e implantação</li>
+     </ul>
+     <div class="cta-row"><a class="btn" href="#contato" data-tipo="frota">Agendar reunião comercial</a></div>
+    </div>
+   </article>
   </div>
+ </div>
 </section>
 
-<section id="seguranca" class="tech-alt">
-  <div class="container">
-    <div class="section-eyebrow">Conformidade e segurança</div>
-    <h2 class="section-title">Equipamento homologado, processo transparente.</h2>
-    <div class="trust-grid">
-      <div class="trust-card">
-        <h4>Homologação Anatel</h4>
-        <p>Todo equipamento com radiofrequência comercializado no Brasil precisa de homologação da Anatel — não é diferencial opcional, é exigência legal. O TrackingYou PRO (modelo J16) é homologado e o número pode ser verificado publicamente antes da contratação.</p>
-        <div class="anatel-num">Nº 04895-25-16219</div>
-      </div>
-      <div class="trust-card">
-        <h4>Instalação e responsabilidade técnica</h4>
-        <p>A instalação do TrackingYou PRO deve ser feita por técnico habilitado — condição prevista no próprio certificado de homologação. Orientamos sua equipe ou indicamos parceiros técnicos para garantir que o equipamento funcione dentro das especificações.</p>
-      </div>
-    </div>
+<!-- EQUIPAMENTOS -->
+<section id="equipamentos">
+ <div class="wrap">
+  <div class="eyebrow">As duas tecnologias</div>
+  <h2>Escolha o equipamento ideal</h2>
+  <p class="sub">Rastreamento ativo e rastreamento passivo, sob o mesmo painel. Cada um resolve uma necessidade, e os dois juntos formam uma camada extra de proteção.</p>
+  <div class="prod">
+   <article class="pc">
+    <div class="pcv"><svg viewBox="0 0 260 180" aria-label="Rastreador TrackingYou PRO"><use href="#pro"/></svg></div>
+    <span class="badge">Rastreamento ativo</span>
+    <h3>TrackingYou PRO</h3>
+    <p class="d">Rastreador veicular 4G/GSM com chip M2M próprio. Instalado no veículo, permite ação remota e monitoramento contínuo.</p>
+    <table class="spec">
+     <tr><td>Conectividade</td><td>4G / GSM (chip M2M)</td></tr>
+     <tr><td>Instalação</td><td>Física, com fiação, por técnico habilitado</td></tr>
+     <tr><td>Bloqueio remoto</td><td>Sim</td></tr>
+     <tr><td>Cerca virtual</td><td>Sim</td></tr>
+     <tr><td>Bateria de backup</td><td>Até 6h sem energia do veículo</td></tr>
+     <tr><td>Indicado para</td><td>Veículos e frotas</td></tr>
+    </table>
+    <div class="price"><small>Equipamento + mensalidade da plataforma · valor sob cotação</small></div>
+    <a class="btn" href="https://wa.me/5511975837457?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20uma%20cota%C3%A7%C3%A3o%20do%20rastreador%20TrackingYou%20PRO." target="_blank" rel="noopener">Pedir cotação</a>
+   </article>
+   <article class="pc">
+    <div class="pcv"><svg viewBox="0 0 180 180" aria-label="Tag TAG+YOU"><use href="#tag"/></svg></div>
+    <span class="badge">Rastreamento passivo</span>
+    <h3>TAG+YOU</h3>
+    <p class="d">Tag compacta, sem chip, que usa a rede Find My da Apple. Sem instalação e sem fiação.</p>
+    <table class="spec">
+     <tr><td>Conectividade</td><td>Bluetooth + rede Find My</td></tr>
+     <tr><td>Instalação</td><td>Nenhuma, é só colocar no veículo ou bem</td></tr>
+     <tr><td>Plano de dados</td><td>Não requer</td></tr>
+     <tr><td>Bateria</td><td>Até 3 anos</td></tr>
+     <tr><td>Resistência</td><td>IP67 (à prova d'água)</td></tr>
+     <tr><td>Indicado para</td><td>Veículos, bens e equipamentos</td></tr>
+    </table>
+    <div class="price"><small>Sem mensalidade · valor sob cotação</small></div>
+    <a class="btn" href="https://wa.me/5511975837457?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20uma%20cota%C3%A7%C3%A3o%20da%20TAG%2BYOU." target="_blank" rel="noopener">Pedir cotação</a>
+   </article>
   </div>
+  <div class="combo">
+   <div>
+    <h3>Uso combinado: uma camada extra de proteção</h3>
+    <p>Em furtos e roubos, bloqueadores de sinal (os "chupa-cabra" ou jammers) podem neutralizar temporariamente rastreadores GSM/GPS. Para quem precisa de mais segurança, recomendamos as duas tecnologias no mesmo veículo.</p>
+   </div>
+   <ul>
+    <li><b>Redundância real:</b> se um sinal for comprometido, o outro continua ativo, em frequência distinta.</li>
+    <li><b>Ativo + passivo:</b> o PRO permite ação remota; a TAG+YOU rastreia mesmo sem conexão celular.</li>
+   </ul>
+  </div>
+ </div>
 </section>
 
-<section id="processo">
-  <div class="container">
-    <div class="section-eyebrow">Como funciona a contratação</div>
-    <h2 class="section-title">Cada operação tem um porte diferente. A proposta também.</h2>
-    <p class="section-sub">Não trabalhamos com preço fechado de prateleira — o volume de equipamentos, a estrutura da sua operação e as condições de contrato definem a proposta: aquisição dos equipamentos e mensalidade da plataforma, com valores por volume.</p>
-    <div class="process-steps">
-      <div class="process-step">
-        <h4>Contato inicial</h4>
-        <p>Você nos conta sobre a operação: frota, ativos, número aproximado de unidades.</p>
-      </div>
-      <div class="process-step">
-        <h4>Levantamento técnico</h4>
-        <p>Entendemos qual tecnologia (ou combinação) faz sentido para o seu caso.</p>
-      </div>
-      <div class="process-step">
-        <h4>Proposta personalizada</h4>
-        <p>Você recebe uma proposta comercial com valores, prazos e condições específicas.</p>
-      </div>
-      <div class="process-step">
-        <h4>Implantação</h4>
-        <p>Equipamentos entregues, plataforma configurada e equipe treinada para operar.</p>
-      </div>
-    </div>
+<!-- FROTAS: detalhes -->
+<section class="alt" id="setores">
+ <div class="wrap">
+  <div class="eyebrow">Para frotas e instituições</div>
+  <h2>Feito para operações que não podem perder o rastro do que é essencial</h2>
+  <p class="sub">De frotas municipais a operações de segurança patrimonial, a plataforma se adapta ao tamanho e à estrutura de cada cliente.</p>
+  <div class="sgrid">
+   <div class="sc"><h3>Setor Público</h3><p>Gestão de frota, viaturas e ambulâncias, com plataforma white label e controle por secretaria ou departamento.</p></div>
+   <div class="sc"><h3>Frotas e Logística</h3><p>Rastreamento em tempo real, cerca virtual e bloqueio remoto para dezenas ou milhares de veículos.</p></div>
+   <div class="sc"><h3>Segurança Patrimonial</h3><p>Camada extra de proteção com tags para bens e equipamentos sensíveis a extravio ou furto.</p></div>
+   <div class="sc"><h3>Empresas e Ativos</h3><p>Controle centralizado de veículos e equipamentos móveis, com relatórios por departamento.</p></div>
   </div>
+  <div class="wl">
+   <div>
+    <h3>Plataforma white label, com a hierarquia de acesso da sua organização</h3>
+    <p>A plataforma pode operar com a identidade da sua empresa ou instituição: nome do sistema, logotipo, cores e domínio próprio. A TrackingYou continua responsável pela infraestrutura e pela manutenção.</p>
+    <p>Relatórios segmentados por usuário, departamento ou veículo, trilha de auditoria de todas as ações e organização por setor ou filial.</p>
+    <div class="pdf"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#2FAF62" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 11v6m-3-3l3 3 3-3"/></svg><div><b>Apresentação completa em PDF</b><span>Baixe e compartilhe com quem decide a contratação.</span><br><a class="btn sm" style="margin-top:10px" href="trackingyou-apresentacao.pdf">Baixar apresentação</a></div></div>
+   </div>
+   <table class="roles">
+    <tr><th>Perfil</th><th>Acesso</th></tr>
+    <tr><td>Administrador</td><td>Controle total: cria usuários, define permissões e vê toda a operação</td></tr>
+    <tr><td>Gerente</td><td>Gerencia veículos, bens e equipe do seu setor ou departamento</td></tr>
+    <tr><td>Operador</td><td>Dia a dia: localização, alertas e histórico</td></tr>
+    <tr><td>Consulta</td><td>Somente leitura, para auditoria e órgãos de controle</td></tr>
+   </table>
+  </div>
+ </div>
 </section>
 
-<section id="duvidas" class="tech-alt">
-  <div class="container">
-    <div class="section-eyebrow">Dúvidas frequentes</div>
-    <h2 class="section-title">Perguntas que recebemos antes da reunião.</h2>
-    <div class="faq-list">
-      <details><summary>O equipamento é comprado ou alugado?</summary><p>Os rastreadores são adquiridos pela sua empresa ou instituição. A plataforma, o chip M2M e o suporte são cobrados em mensalidade por veículo, com valores menores conforme o volume.</p></details>
-      <details><summary>O chip de dados está incluso?</summary><p>Sim. O TrackingYou PRO usa chip M2M já incluso na mensalidade — sem conta de celular à parte.</p></details>
-      <details><summary>Como é feita a instalação?</summary><p>O TrackingYou PRO é instalado no veículo por técnico habilitado; orientamos sua equipe ou indicamos parceiros. A TAG+YOU não precisa de instalação.</p></details>
-      <details><summary>O que acontece em caso de roubo ou furto?</summary><p>A plataforma avisa sobre movimento fora de hora, violação de bateria e uso de jammer, e permite bloquear o veículo remotamente. Para operações críticas, recomendamos combinar o PRO com a TAG+YOU.</p></details>
-      <details><summary>Dá para acompanhar pelo celular?</summary><p>Sim. Há aplicativo para iOS e Android, com as mesmas permissões da versão web e sem custo adicional por usuário.</p></details>
-      <details><summary>Vocês atendem fora de São Paulo?</summary><p>Sim. Atendemos setor público, frotas, logística e segurança patrimonial em todo o Brasil.</p></details>
-    </div>
+<!-- faixa foto -->
+<div class="band" id="bandph"><div class="wrap"><h2>Controle total do veículo e da operação, do mapa ao relatório.</h2></div></div>
+
+<!-- CONFORMIDADE -->
+<section id="seguranca">
+ <div class="wrap">
+  <div class="eyebrow">Conformidade e segurança</div>
+  <h2>Equipamento homologado, processo transparente</h2>
+  <p class="sub">Você confere a homologação antes de contratar.</p>
+  <div class="conf">
+   <div class="cf"><h3>Homologação Anatel</h3><p>Todo equipamento com radiofrequência comercializado no Brasil precisa de homologação da Anatel. O TrackingYou PRO (modelo J16) é homologado, e o número pode ser verificado publicamente antes da contratação.</p><span class="anatel">Nº 04895-25-16219</span></div>
+   <div class="cf"><h3>Instalação e responsabilidade técnica</h3><p>A instalação do TrackingYou PRO deve ser feita por técnico habilitado, condição prevista no próprio certificado de homologação. Orientamos sua equipe ou indicamos parceiros técnicos para o equipamento funcionar dentro das especificações.</p></div>
   </div>
+ </div>
 </section>
 
-<section class="cta-final" id="contato">
-  <div class="container">
-    <div class="cta-grid">
-      <div class="cta-copy">
-        <div class="section-eyebrow">Fale com o time comercial</div>
-        <h2>Vamos agendar uma reunião e entender sua operação.</h2>
-        <p style="color:var(--muted); font-size:1.02rem; margin-bottom:2rem; line-height:1.7;">Sem valores fechados de prateleira — sua proposta é dimensionada pelo tamanho e pela necessidade real da sua empresa ou instituição.</p>
-        <ul class="cta-value-list">
-          <li><span class="check-ic">✓</span> Diagnóstico técnico gratuito da sua operação</li>
-          <li><span class="check-ic">✓</span> Demonstração da plataforma ao vivo</li>
-          <li><span class="check-ic">✓</span> Proposta comercial personalizada, por escrito</li>
-        </ul>
-        <p class="cta-note">Atendemos setor público, empresas de frota, logística e segurança patrimonial em todo o Brasil.</p>
-        <img class="photo photo-cta" src="https://images.unsplash.com/photo-1713576561112-b6f42f40b1db?auto=format&fit=crop&q=70&w=1200" srcset="https://images.unsplash.com/photo-1713576561112-b6f42f40b1db?auto=format&fit=crop&q=70&w=640 640w, https://images.unsplash.com/photo-1713576561112-b6f42f40b1db?auto=format&fit=crop&q=70&w=1200 1200w, https://images.unsplash.com/photo-1713576561112-b6f42f40b1db?auto=format&fit=crop&q=70&w=1800 1800w" sizes="(max-width:900px) 100vw, 560px" alt="Vista aérea de rodovia com veículos em movimento" loading="lazy" decoding="async">
-      </div>
-
-      <form class="cta-form" id="lead-form">
-        <div class="fg">
-          <label for="f-nome">Nome</label>
-          <input type="text" id="f-nome" required placeholder="Seu nome">
-        </div>
-        <div class="fg">
-          <label for="f-empresa">Empresa / Instituição</label>
-          <input type="text" id="f-empresa" required placeholder="Nome da empresa ou órgão público">
-        </div>
-        <div class="fg-row">
-          <div class="fg">
-            <label for="f-cargo">Cargo</label>
-            <input type="text" id="f-cargo" placeholder="Ex: Diretor de frota">
-          </div>
-          <div class="fg">
-            <label for="f-telefone">WhatsApp</label>
-            <input type="tel" id="f-telefone" required placeholder="(00) 00000-0000">
-          </div>
-        </div>
-        <div class="fg-row">
-          <div class="fg">
-            <label for="f-setor">Setor</label>
-            <select id="f-setor">
-              <option>Setor Público</option>
-              <option>Frotas e Logística</option>
-              <option>Segurança Patrimonial</option>
-              <option>Outro</option>
-            </select>
-          </div>
-          <div class="fg">
-            <label for="f-porte">Porte da operação</label>
-            <select id="f-porte">
-              <option>Até 10 veículos/itens</option>
-              <option>11 a 50</option>
-              <option>51 a 200</option>
-              <option>Mais de 200</option>
-            </select>
-          </div>
-        </div>
-        <button type="submit" class="btn-primary" style="width:100%; justify-content:center; margin-top:0.5rem;">Agendar reunião comercial →</button>
-        <p style="font-size:0.76rem; color:var(--muted); text-align:center; margin-top:0.9rem;">Ao enviar, você será direcionado ao WhatsApp com seus dados preenchidos.</p>
-      </form>
-    </div>
+<!-- COMO CONTRATAR -->
+<section class="alt" id="processo">
+ <div class="wrap">
+  <div class="eyebrow">Como funciona a contratação</div>
+  <h2>Simples para quem tem um veículo, sob medida para quem tem uma frota</h2>
+  <p class="sub">Frota ou empresa: não trabalhamos com preço fechado de prateleira. O volume de equipamentos e as condições do contrato definem a proposta, com aquisição dos equipamentos e mensalidade da plataforma por volume.</p>
+  <h3 class="sh">Veículo individual</h3>
+  <div class="steps steps3">
+   <div class="st"><h3>Escolha</h3><p>Rastreador PRO 4G com bloqueio ou TAG+YOU sem mensalidade. Se tiver dúvida, a gente ajuda.</p></div>
+   <div class="st"><h3>Fale com a gente</h3><p>Peça atendimento pelo WhatsApp e receba valores e condições.</p></div>
+   <div class="st"><h3>Acompanhe pelo app</h3><p>Com o equipamento ativo, veja o veículo no mapa e use o bloqueio remoto pelo celular.</p></div>
   </div>
+  <h3 class="sh">Frotas e empresas</h3>
+  <div class="steps">
+   <div class="st"><h3>Contato inicial</h3><p>Você conta sobre a operação: frota, ativos e número aproximado de unidades.</p></div>
+   <div class="st"><h3>Levantamento técnico</h3><p>Entendemos qual tecnologia, ou combinação, faz sentido para o seu caso.</p></div>
+   <div class="st"><h3>Proposta personalizada</h3><p>Proposta comercial por escrito, com valores, prazos e condições.</p></div>
+   <div class="st"><h3>Implantação</h3><p>Equipamentos entregues, plataforma configurada e equipe treinada.</p></div>
+  </div>
+ </div>
 </section>
 
-<script>
-  document.getElementById('lead-form').addEventListener('submit', function(e){
-    e.preventDefault();
-    const nome = document.getElementById('f-nome').value.trim();
-    const empresa = document.getElementById('f-empresa').value.trim();
-    const cargo = document.getElementById('f-cargo').value.trim();
-    const telefone = document.getElementById('f-telefone').value.trim();
-    const setor = document.getElementById('f-setor').value;
-    const porte = document.getElementById('f-porte').value;
+<!-- FAQ -->
+<section id="duvidas">
+ <div class="wrap">
+  <div class="eyebrow">Dúvidas frequentes</div>
+  <h2>Perguntas que recebemos antes de contratar</h2>
+  <div class="faq">
+   <h3 class="g">Veículo individual</h3>
+   <details><summary>Qual a diferença entre o PRO e a TAG+YOU?</summary><p>O TrackingYou PRO é um rastreador 4G instalado no veículo: mostra a posição em tempo real e permite bloqueio remoto e cerca virtual. A TAG+YOU é uma tag sem chip que usa a rede Find My: não precisa de instalação nem de plano de dados, mas não tem bloqueio remoto. Para mais proteção, dá para usar as duas no mesmo veículo.</p></details>
+   <details><summary>Posso contratar para um único veículo?</summary><p>Sim. Atendemos veículo individual e frotas. Peça atendimento pelo WhatsApp e indicamos a melhor opção para o seu caso.</p></details>
+   <details><summary>Dá para acompanhar pelo celular?</summary><p>Sim. Há aplicativo para iOS e Android, com as mesmas permissões da versão web e sem custo adicional por usuário.</p></details>
+   <details><summary>O que acontece em caso de roubo ou furto?</summary><p>A plataforma avisa sobre movimento fora de hora, violação de bateria e uso de jammer, e permite bloquear o veículo remotamente. Para quem precisa de mais segurança, recomendamos combinar o PRO com a TAG+YOU.</p></details>
+   <h3 class="g">Frotas e empresas</h3>
+   <details><summary>O equipamento é comprado ou alugado?</summary><p>Os rastreadores são adquiridos pela sua empresa ou instituição. A plataforma, o chip M2M e o suporte são cobrados em mensalidade por veículo, com valores menores conforme o volume.</p></details>
+   <details><summary>O chip de dados está incluso?</summary><p>Sim. O TrackingYou PRO usa chip M2M já incluso na mensalidade, sem conta de celular à parte.</p></details>
+   <details><summary>Como é feita a instalação?</summary><p>O TrackingYou PRO é instalado no veículo por técnico habilitado; orientamos sua equipe ou indicamos parceiros. A TAG+YOU não precisa de instalação.</p></details>
+   <details><summary>Vocês atendem fora de São Paulo?</summary><p>Sim. Atendemos setor público, frotas, logística, segurança patrimonial e veículos individuais em todo o Brasil.</p></details>
+  </div>
+ </div>
+</section>
 
-    let msg = `Olá! Gostaria de agendar uma reunião comercial com a TrackingYou.\n\n`;
-    msg += `Nome: ${nome}\n`;
-    msg += `Empresa/Instituição: ${empresa}\n`;
-    if (cargo) msg += `Cargo: ${cargo}\n`;
-    msg += `WhatsApp para contato: ${telefone}\n`;
-    msg += `Setor: ${setor}\n`;
-    msg += `Porte da operação: ${porte}`;
+<!-- CONTATO -->
+<section class="alt" id="contato">
+ <div class="wrap ct">
+  <div>
+   <div class="eyebrow">Fale com a gente</div>
+   <h2>Vamos proteger seu veículo ou sua frota?</h2>
+   <p class="sub" style="margin-bottom:0">Escolha o tipo de atendimento, preencha e continue pelo WhatsApp com os dados já preenchidos.</p>
+   <ul class="vl" id="vlist">
+    <li>Orientação para escolher entre PRO, TAG+YOU ou os dois</li>
+    <li>Demonstração da plataforma</li>
+    <li>Proposta por escrito para frotas e empresas</li>
+   </ul>
+   <p class="note">Atendemos veículos individuais, empresas de frota, logística, setor público e segurança patrimonial em todo o Brasil.</p>
+  </div>
+  <form class="form" id="lead-form">
+   <div class="tabs"><button type="button" class="on" data-t="ind">Veículo individual</button><button type="button" data-t="frota">Frota ou empresa</button></div>
+   <div class="fg"><label for="f-nome">Nome</label><input id="f-nome" required placeholder="Seu nome" autocomplete="name"></div>
+   <div class="fg"><label for="f-tel">WhatsApp</label><input id="f-tel" type="tel" required placeholder="(00) 00000-0000" autocomplete="tel"></div>
+   <div data-for="ind">
+    <div class="row">
+     <div class="fg"><label for="f-int">Tenho interesse em</label><select id="f-int"><option>Rastreador PRO 4G com bloqueio</option><option>TAG+YOU (sem mensalidade)</option><option>Os dois juntos</option><option>Preciso de ajuda para escolher</option></select></div>
+     <div class="fg"><label for="f-vei">Veículo</label><input id="f-vei" placeholder="Ex: carro, moto"></div>
+    </div>
+   </div>
+   <div data-for="frota" class="hid">
+    <div class="fg"><label for="f-emp">Empresa / Instituição</label><input id="f-emp" placeholder="Nome da empresa ou órgão público"></div>
+    <div class="row">
+     <div class="fg"><label for="f-cargo">Cargo</label><input id="f-cargo" placeholder="Ex: Diretor de frota"></div>
+     <div class="fg"><label for="f-setor">Setor</label><select id="f-setor"><option>Frotas e Logística</option><option>Setor Público</option><option>Segurança Patrimonial</option><option>Locadora</option><option>Outro</option></select></div>
+    </div>
+    <div class="fg"><label for="f-porte">Porte da operação</label><select id="f-porte"><option>Até 10 veículos/itens</option><option>11 a 50</option><option>51 a 200</option><option>Mais de 200</option></select></div>
+   </div>
+   <button class="btn" type="submit" id="f-btn">Continuar no WhatsApp</button>
+   <small>Ao continuar, você será direcionado ao WhatsApp com seus dados preenchidos.</small>
+  </form>
+ </div>
+</section>
 
-    const url = 'https://wa.me/5511975837457?text=' + encodeURIComponent(msg);
-    window.open(url, '_blank');
-  });
-</script>
+</main>
 
 <footer>
-  <div class="container">
-    <div class="footer-grid">
-      <div>
-        <div class="footer-logo">Tracking<span style="color:var(--teal-bright)">You</span></div>
-        <div class="footer-meta" style="margin-top:8px;">
-          MF Rastreadores e Soluções Tecnológicas LTDA · CNPJ 64.890.295/0001-00<br>
-          R. Caldas Novas, 50, Cond. B Trade — Bethaville I, Barueri – SP
-        </div>
-        <div class="footer-contact">
-          <a href="https://wa.me/5511975837457" target="_blank" rel="noopener">WhatsApp comercial: (11) 97583-7457</a>
-          <a href="https://app.tracking-you.com" target="_blank" rel="noopener">Acessar plataforma</a>
-        </div>
-        <div class="photo-credit">Fotos: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></div>
-      </div>
-      <ul class="footer-links">
-        <li><a href="#tecnologias">Tecnologias</a></li>
-        <li><a href="#plataforma">Plataforma</a></li>
-        <li><a href="#funcionalidades">Funcionalidades</a></li>
-        <li><a href="#duvidas">Dúvidas</a></li>
-        <li><a href="#contato">Contato</a></li>
-      </ul>
-    </div>
-  </div>
+ <div class="wrap">
+  <div><b>TrackingYou</b><br>MF Rastreadores e Soluções Tecnológicas LTDA · CNPJ 64.890.295/0001-00<br>R. Caldas Novas, 50, Cond. B Trade — Bethaville I, Barueri – SP<br>WhatsApp comercial: (11) 97583-7457</div>
+  <div class="lk"><a href="https://app.tracking-you.com" target="_blank" rel="noopener">Acessar plataforma</a><a href="#plataforma">Plataforma</a><a href="#equipamentos">Equipamentos</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></div>
+  <div>Fotos: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></div>
+ </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/5511975837457?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20falar%20com%20o%20time%20comercial%20da%20TrackingYou." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
-  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm0-21.6A11.8 11.8 0 0 0 1.9 17.9L.2 24l6.3-1.6A11.8 11.8 0 1 0 12 .2z"/></svg>
-</a>
+<a class="wa" href="https://wa.me/5511975837457?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20falar%20com%20o%20time%20da%20TrackingYou." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm5.3 14c-.2.6-1.2 1.1-1.7 1.2-.4.1-1 .1-3.2-.7-2.700-1.100-4.400-3.800-4.500-4-.1-.2-1.100-1.400-1.100-2.700s.7-1.900 1-2.200c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.100 1.500 1.800 1 .9 1.800 1.100 2.100 1.300.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.900.9c.3.1.5.2.5.3.1.1.1.6-.1 1.100z"/></svg></a>
 
+<script>
+(function(){
+  var WA='5511975837457';
+  /* menu mobile */
+  var bg=document.getElementById('burger'),mn=document.getElementById('menu');
+  bg.addEventListener('click',function(){mn.classList.toggle('open')});
+  mn.addEventListener('click',function(e){if(e.target.tagName==='A')mn.classList.remove('open')});
+
+  /* fotos de fundo com falha silenciosa */
+  function bgImg(id,url){var im=new Image();im.onload=function(){document.getElementById(id).style.backgroundImage="url('"+url+"')"};im.src=url}
+  bgImg('heroPh','https://images.unsplash.com/photo-1700934509422-075b6e2830bb?auto=format&fit=crop&q=70&w=1600');
+  bgImg('bandph','https://images.unsplash.com/photo-1713576561112-b6f42f40b1db?auto=format&fit=crop&q=70&w=1600');
+
+  /* formulário: dois tipos de atendimento */
+  var tipo='ind';
+  var tabs=document.querySelectorAll('.tabs button');
+  function setTipo(t){
+    tipo=t;
+    tabs.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-t')===t)});
+    document.querySelectorAll('[data-for]').forEach(function(d){d.classList.toggle('hid',d.getAttribute('data-for')!==t)});
+    document.getElementById('f-emp').required=(t==='frota');
+    document.getElementById('f-btn').textContent=(t==='frota')?'Agendar reunião comercial':'Continuar no WhatsApp';
+  }
+  tabs.forEach(function(b){b.addEventListener('click',function(){setTipo(b.getAttribute('data-t'))})});
+  document.querySelectorAll('[data-tipo]').forEach(function(a){a.addEventListener('click',function(){setTipo(a.getAttribute('data-tipo'))})});
+
+  /* máscara simples de telefone */
+  var tel=document.getElementById('f-tel');
+  tel.addEventListener('input',function(){
+    var d=tel.value.replace(/\D/g,'').slice(0,11),o=d;
+    if(d.length>2)o='('+d.slice(0,2)+') '+d.slice(2);
+    if(d.length>7)o='('+d.slice(0,2)+') '+d.slice(2,7)+'-'+d.slice(7);
+    tel.value=o;
+  });
+
+  /* origem (ex.: ?utm_source=carsz) */
+  var origem='';
+  try{var q=new URLSearchParams(location.search);origem=q.get('utm_source')||''}catch(e){}
+
+  document.getElementById('lead-form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=function(id){return document.getElementById(id).value.trim()};
+    var m='';
+    if(tipo==='frota'){
+      m='Olá! Gostaria de agendar uma reunião comercial com a TrackingYou.\n\n';
+      m+='Nome: '+v('f-nome')+'\nEmpresa/Instituição: '+v('f-emp')+'\n';
+      if(v('f-cargo'))m+='Cargo: '+v('f-cargo')+'\n';
+      m+='WhatsApp para contato: '+v('f-tel')+'\nSetor: '+v('f-setor')+'\nPorte da operação: '+v('f-porte');
+    }else{
+      m='Olá! Quero proteger meu veículo com a TrackingYou.\n\n';
+      m+='Nome: '+v('f-nome')+'\nWhatsApp para contato: '+v('f-tel')+'\nInteresse: '+v('f-int')+'\n';
+      if(v('f-vei'))m+='Veículo: '+v('f-vei');
+    }
+    if(origem)m+='\n\nOrigem: '+origem;
+    window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(m),'_blank');
+  });
+})();
+</script>
 </body>
 </html>
