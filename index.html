@@ -62,6 +62,12 @@ h1{font-size:clamp(34px,4.6vw,52px);line-height:1.08;margin-bottom:18px;letter-s
 
 /* platform */
 .plat{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.win{margin:0;border-radius:12px;overflow:hidden;background:#1d1d1d;border:1px solid #3a3a3a}
+.win .wbar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#2b2b2b;border-bottom:1px solid #3a3a3a}
+.win .wbar i{width:10px;height:10px;border-radius:50%;background:#ff5f57}.win .wbar i:nth-child(2){background:#febc2e}.win .wbar i:nth-child(3){background:#28c840}
+.win .wbar span{flex:1;margin:0 40px 0 14px;padding:3px 12px;border-radius:6px;background:#3a3a3a;color:#aaa;font-size:12px;text-align:center;white-space:nowrap;overflow:hidden}
+.win img{display:block;width:100%;height:auto}
+@media(max-width:560px){.win .wbar span{margin:0 0 0 8px}.win .wbar i:nth-child(n+2){display:none}}
 .shot{filter:drop-shadow(0 22px 40px rgba(0,0,0,.5))}
 .feat{list-style:none;margin:0 0 26px}
 .feat li{position:relative;padding-left:36px;margin-bottom:14px;color:var(--l)}
@@ -387,7 +393,7 @@ footer b{color:#fff}footer .lk{display:flex;gap:18px;flex-wrap:wrap}footer a:hov
 <section id="plataforma">
  <div class="wrap">
   <div class="plat">
-   <svg class="shot" viewBox="0 0 640 400" role="img" aria-label="Painel da plataforma TrackingYou com mapa, lista de veículos e botão de bloqueio"><use href="#dash"/></svg>
+   <figure class="shot win"><div class="wbar"><i></i><i></i><i></i><span>app.tracking-you.com</span></div><img src="plataforma.webp" width="800" height="500" loading="lazy" alt="Tela da plataforma TrackingYou com mapa em tempo real, cerca virtual e lista de veículos"></figure>
    <div>
     <div class="eyebrow">Plataforma TrackingYou</div>
     <h2>Rastreio e bloqueio em uma só plataforma</h2>
